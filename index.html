@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Road to the Final | Data analysis project</title>
+<meta name="description" content="A data project that plays the rest of this season's Champions League 20,000 times. Change a result and watch every club's chances move.">
+<meta name="theme-color" content="#0a0820">
+<link rel="canonical" href="https://nasrawi04.github.io/road-to-the-final-data-analysis/">
+<meta property="og:title" content="Road to the Final | Data analysis project">
+<meta property="og:description" content="The rest of this season's Champions League, played 20,000 times. Change a result and watch every club's chances move.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://nasrawi04.github.io/road-to-the-final-data-analysis/">
+<meta property="og:image" content="https://nasrawi04.github.io/road-to-the-final-data-analysis/preview.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="vendor/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#bracket">Skip to the bracket</a>
+<nav class="top" aria-label="Sections">
+  <a class="brand" href="#top"><img src="favicon.svg" alt="" width="26" height="26">Road to the Final</a>
+  <div><a href="#bracket">Bracket</a><a href="#club">Your club</a><a href="#predict">Predictor</a><a href="#comebacks">Comebacks</a><a href="#dashboard">Dashboard</a><a href="#trust">Accuracy</a></div>
+</nav>
+<main id="top">
+  <section class="story" aria-label="How the forecast works">
+    <div class="stage"><canvas id="tower" role="img" aria-label="A tower of light. Each light is a club climbing through the rounds of the Champions League, and only one reaches the top. The chances are in the text and in the bracket below."></canvas></div>
+    <div class="steps">
+      <header class="hero"><div class="wrap">
+        <h1>Road <br>to the <br>Final</h1>
+        <p id="lead" class="lead">Loading the data…</p>
+      </div></header>
+      <article class="step" data-step="one"><div class="card"><h2 id="h-one"></h2><p id="t-one"></p><p class="act"><button type="button" class="button" id="another">Play another season</button></p></div></article>
+      <article class="step" data-step="many"><div class="card"><p class="big">20,000</p><h2>Then I played it 20,000 times</h2><p id="t-many"></p></div></article>
+      <article class="step" data-step="odds"><div class="card"><p class="big" id="b-odds"></p><h2 id="h-odds"></h2><p id="t-odds"></p></div></article>
+    </div>
+  </section>
+
+  <section class="block" id="bracket"><div class="wide">
+    <div class="head"><h2>Play the knockouts yourself</h2><p class="body">Choose a club to send it through, and every chance after that is worked out again. The number is its chance of winning that tie from here. Dimmed clubs are the likeliest to get there.</p></div>
+    <div class="bar-row"><button type="button" class="button" id="play">Play it out</button><button type="button" class="button quiet" id="redraw">New draw</button><button type="button" class="button quiet" id="clear" disabled>Clear results</button><p id="b-note" class="note"></p></div>
+    <div class="rounds" id="rounds" role="group" aria-label="Round"></div>
+    <div class="tree" id="tree"></div>
+    <p id="b-say" class="say" role="status"></p>
+    <h3 id="b-win-h"></h3>
+    <div id="b-win" class="winbars" role="group" aria-labelledby="b-win-h"></div>
+  </div></section>
+
+  <section class="block raised" id="club"><div class="wrap">
+    <div class="head"><h2>Two matches left. What does your club need?</h2><p class="body" id="t-club"></p></div>
+    <div class="pair">
+      <figure><figcaption>Where each club could finish <small>Brighter: more likely</small></figcaption><div id="c-places" class="places"></div></figure>
+      <div class="panel">
+        <label>Club <select id="pick"></select></label>
+        <div id="fixtures"></div>
+        <div id="needs" class="needs"></div>
+        <p id="t-needs" class="small" role="status"></p>
+      </div>
+    </div>
+  </div></section>
+
+  <section class="block" id="predict"><div class="wrap">
+    <div class="head"><h2>Any two clubs</h2><p class="body">Every club from the last 15 seasons that has played in the past year, even those not in it this time.</p></div>
+    <div class="controls">
+      <label>First club <select id="p1"></select></label>
+      <label>Second club <select id="p2"></select></label>
+      <div class="field"><span id="l-kind">Where they play</span><div class="seg" id="kind" role="group" aria-labelledby="l-kind"></div></div>
+    </div>
+    <div class="controls" id="first-leg"></div>
+    <div class="result"><div id="p-odds"></div><figure><figcaption id="p-cap"></figcaption><div id="p-grid" class="grid"></div></figure></div>
+  </div></section>
+
+  <section class="block raised" id="comebacks"><div class="wrap split">
+    <div class="aside"><h2>Losing the first match isn't the end, but it's close</h2><p id="t-come" class="body"></p>
+      <p class="keys"><span class="key" style="--k:var(--hot)">Came back to go through</span><span class="key" style="--k:var(--mid)">Led and went through</span></p>
+      <div id="c-rates" class="rates"></div></div>
+    <figure><figcaption>Every two-match tie that had a leader, seen from the club that went through</figcaption><div id="c-threads" class="chart threads"></div></figure>
+  </div></section>
+
+  <section class="block" id="dashboard"><div class="wrap">
+    <div class="head"><h2>The same data in Power BI</h2><p class="body">Filter by country, season or stage, and right-click any club to open its own page.</p></div>
+    <video class="demo" controls playsinline muted preload="none" poster="dashboard.jpg" width="1600" height="900" src="dashboard.mp4" aria-label="A 46-second tour of the Power BI dashboard, without sound"></video>
+    <p class="body">A 46-second tour, no sound. The <a href="https://github.com/Nasrawi04/road-to-the-final-data-analysis/tree/main/dashboard">formulas and pictures of each page</a> are on GitHub.</p>
+  </div></section>
+
+  <section class="block light" id="trust"><div class="wrap">
+    <div class="head"><h2>It missed the last two champions</h2><p id="t-trust" class="body"></p></div>
+    <div class="pair even">
+      <figure><figcaption>Chance to win, as the model would have said at the time</figcaption><div id="c-past" class="past"></div></figure>
+      <figure><figcaption>Knockout ties: how sure it was, and how often it was right</figcaption><div id="c-cal" class="chart cal"></div></figure>
+    </div>
+    <p id="t-model" class="body wide-text"></p>
+  </div></section>
+
+  <section class="wrap block notes">
+    <h2>How this was made</h2>
+    <ul>
+      <li><b>Ratings</b> are Elo ratings worked out from results only. A win moves a club up, more so against a strong side. European matches also move a club's whole league, so leagues can be compared.</li>
+      <li><b>Goals</b> come from a model that turns the gap between two ratings, and playing at home, into an average number of goals for each side.</li>
+      <li><b>Each simulated season</b> plays the matches that are left, makes the table with the main official tie-breaks, makes the draw, then plays every tie with extra time and penalties.</li>
+      <li><b>Ratings are estimates</b>, so every simulated season nudges each club a little up or down first.</li>
+      <li><b>On this page</b> the bracket and club chances are worked out live in your browser with the same method.</li>
+    </ul>
+    <div>
+      <p class="body"><strong>What this can't show.</strong> It only knows results. Injuries, transfers, tired players and new managers aren't in it. Forcing a result doesn't change a club's rating. This season's domestic results stop in September or October in my source, so some recent form is missing. Clubs from smaller leagues have fewer matches here, so their chances are less certain.</p>
+      <p class="body" id="t-made"></p>
+      <p class="body">Past results come from <a href="https://github.com/openfootball">openfootball</a> (public domain). This season's results and fixtures come from <a href="https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Champions_League_league_phase">Wikipedia</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>).</p>
+      <p class="body">This is an independent student project, not connected to or endorsed by UEFA or any club. It isn't betting advice. It uses no cookies or tracking.</p>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap"><p class="end">Made by Mohammad Rahimi</p><p>Computing and IT student at RIT Dubai. <a href="https://mohammad.myscreenfolio.com">See my other projects</a></p><a href="#top">Back to the top</a></div></footer>
+<div id="tip" class="tip"></div>
+<script src="vendor/d3.min.js"></script>
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="controls.js"></script>
+<script src="engine.js"></script>
+<script src="tower.js"></script>
+<script src="bracket.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
