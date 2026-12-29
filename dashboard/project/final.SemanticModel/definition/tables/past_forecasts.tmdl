@@ -1,0 +1,54 @@
+table past_forecasts
+	lineageTag: 76a3a5a9-2f88-5745-a8e7-89765e109feb
+
+	column season
+		dataType: string
+		lineageTag: ae8c53cb-0b71-594a-a8c4-490851473a44
+		summarizeBy: none
+		sourceColumn: season
+
+	column forecast_made
+		dataType: string
+		lineageTag: 8eb62044-34d7-58ca-8a38-affb4138c283
+		summarizeBy: none
+		sourceColumn: forecast_made
+		sortByColumn: made_order
+
+	column club
+		dataType: string
+		lineageTag: 8c8137b5-201e-5011-a846-73b0b462c592
+		summarizeBy: none
+		sourceColumn: club
+
+	column chance_to_win
+		dataType: double
+		formatString: 0%
+		lineageTag: eb792f3c-d4de-5850-863b-fcd875395a23
+		summarizeBy: none
+		sourceColumn: chance_to_win
+
+	column won
+		dataType: boolean
+		lineageTag: e34ce3d7-6fee-51d5-8ece-5ce02a3d704b
+		summarizeBy: none
+		sourceColumn: won
+
+	column made_order
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 9f483d53-ab68-5a2a-88c7-8542c01dfc1d
+		summarizeBy: none
+		sourceColumn: made_order
+
+	partition past_forecasts = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\past_forecasts.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"season", type text}, {"forecast_made", type text}, {"club", type text}, {"chance_to_win", type number}, {"won", type logical}}, "en-US"),
+				    Ordered = Table.AddColumn(Typed, "made_order", each if Text.StartsWith([forecast_made], "Before") then 1 else 2, Int64.Type)
+				in
+				    Ordered
+

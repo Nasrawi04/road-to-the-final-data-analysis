@@ -1,0 +1,10 @@
+data/raw/
+.venv/
+__pycache__/
+.DS_Store
+dashboard/*.zip
+dashboard/*.pbix
+**/.pbi/
+dashboard/START-HERE.md
+dashboard/chelsea-look.jpg
+dashboard/build-notes.md

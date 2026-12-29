@@ -1,0 +1,36 @@
+relationship ee6ee7e9-583a-5f3e-bc5b-8c50665adf32
+	fromColumn: fact_club_matches.club_id
+	toColumn: dim_club.club_id
+
+relationship cde23290-8e58-500d-bf2a-bb8277ef8cf8
+	fromColumn: fact_club_matches.season_id
+	toColumn: dim_season.season_id
+
+relationship 00bf4d9c-a4fd-5385-9990-f7c57523af70
+	fromColumn: fact_club_matches.stage_id
+	toColumn: dim_stage.stage_id
+
+relationship d2f8bd59-3e40-5e40-a633-08c312c4f855
+	fromColumn: fact_club_matches.match_date
+	toColumn: dim_date.date
+
+relationship 71e83d15-3e83-50d1-8d72-2d41359041a6
+	fromColumn: fact_ties.winner_id
+	toColumn: dim_club.club_id
+
+relationship 0e433081-7049-5fa3-a350-c5a3898a3e91
+	fromColumn: fact_ties.season_id
+	toColumn: dim_season.season_id
+
+relationship 05c536b6-8dd5-588f-997c-126694218a2c
+	fromColumn: fact_ties.stage_id
+	toColumn: dim_stage.stage_id
+
+relationship 3069b971-6518-53ae-9ee7-418c71ad5e8b
+	fromColumn: fact_forecast.club_id
+	toColumn: dim_club.club_id
+
+relationship 3492110f-bce5-5c34-95f1-bf0ace47afec
+	fromColumn: forecast_clubs.club_id
+	toColumn: dim_club.club_id
+

@@ -1,0 +1,355 @@
+table _Measures
+	lineageTag: 5693dafd-ddc1-53b4-980d-37de99c288e2
+
+	/// Number of matches. Each match counts once.
+	measure 'Matches played' = DISTINCTCOUNT ( fact_club_matches[match_id] )
+		formatString: #,0
+		displayFolder: Matches
+		lineageTag: 1607d5b6-53ed-51a2-9deb-c7c39bde865e
+
+	/// Matches counted once for each club in them, so one match counts twice in totals.
+	measure 'Club matches' = COUNTROWS ( fact_club_matches )
+		formatString: #,0
+		displayFolder: Matches
+		lineageTag: 14fc51c7-a86d-504b-8510-4e79228186b0
+
+	/// Number of clubs that played.
+	measure Clubs = DISTINCTCOUNT ( fact_club_matches[club_id] )
+		formatString: #,0
+		displayFolder: Matches
+		lineageTag: 7dcf01f3-2fd9-520f-a9b8-8f8fb613e2a1
+
+	/// Matches won after 90 minutes.
+	measure Wins = CALCULATE ( [Club matches], KEEPFILTERS ( fact_club_matches[result] = "Win" ) )
+		formatString: #,0
+		displayFolder: Matches
+		lineageTag: aed96d1b-c0a5-5abe-a121-d85ae41d4aac
+
+	/// Matches level after 90 minutes.
+	measure Draws = CALCULATE ( [Club matches], KEEPFILTERS ( fact_club_matches[result] = "Draw" ) )
+		formatString: #,0
+		displayFolder: Matches
+		lineageTag: 7ec6666d-2308-5c84-969a-9b2f6574c949
+
+	/// Matches lost after 90 minutes.
+	measure Losses = CALCULATE ( [Club matches], KEEPFILTERS ( fact_club_matches[result] = "Loss" ) )
+		formatString: #,0
+		displayFolder: Matches
+		lineageTag: ec92d6e9-1ace-52d3-8ad0-410399dd73f0
+
+	/// Share of club matches won after 90 minutes.
+	measure 'Win rate' = DIVIDE ( CALCULATE ( [Club matches], KEEPFILTERS ( fact_club_matches[result] = "Win" ) ), [Club matches] )
+		formatString: 0%
+		displayFolder: Matches
+		lineageTag: 336d93c0-a3b7-50fe-86d2-011e65ab8e5e
+
+	/// Win rate, showing 0% instead of a blank when there were matches but no wins.
+	measure 'Win rate shown' = IF ( [Club matches] > 0, [Win rate] + 0 )
+		formatString: 0%
+		displayFolder: Matches
+		lineageTag: d03fbe79-7252-54ae-842e-9bdb2ad5ef75
+
+	/// Goals scored in 90 minutes, all clubs together.
+	measure Goals = SUM ( fact_club_matches[gf] )
+		formatString: #,0
+		displayFolder: Matches
+		lineageTag: 6d105b1b-9885-5a45-8cea-b1f0e9938259
+
+	/// Average goals in a match, both sides together.
+	measure 'Goals per match' = DIVIDE ( [Goals], [Matches played] )
+		formatString: 0.00
+		displayFolder: Matches
+		lineageTag: 986605ee-1cc9-5353-8461-106e39e85011
+
+	/// Average goals a club scored per match.
+	measure 'Goals for per match' = DIVIDE ( SUM ( fact_club_matches[gf] ), [Club matches] )
+		formatString: 0.00
+		displayFolder: Matches
+		lineageTag: fa6307b5-a17b-5ef9-9955-71e7a7a50495
+
+	/// Average goals a club let in per match.
+	measure 'Goals against per match' = DIVIDE ( SUM ( fact_club_matches[ga] ), [Club matches] )
+		formatString: 0.00
+		displayFolder: Matches
+		lineageTag: df8606e8-ee2d-5f08-9f7f-a8013cc91db1
+
+	/// Titles won since 2011-12. Does not react to season or stage filters.
+	measure Titles = SUM ( dim_club[titles] )
+		formatString: #,0
+		displayFolder: Matches
+		lineageTag: 346f58ac-390a-5a71-bf26-016f277a0b86
+
+	/// Matches with a home side. Neutral grounds are left out.
+	measure 'Home matches' = CALCULATE ( [Club matches], fact_club_matches[venue] = "Home" )
+		formatString: #,0
+		displayFolder: Home advantage
+		lineageTag: 875d355c-a7b6-5210-a39d-8172761bfe3d
+
+	/// Share of matches the home side won.
+	measure 'Home win rate' = DIVIDE ( CALCULATE ( [Club matches], fact_club_matches[venue] = "Home", fact_club_matches[result] = "Win" ), [Home matches] )
+		formatString: 0%
+		displayFolder: Home advantage
+		lineageTag: adf16f57-bf9e-5d80-aed0-8a2952392972
+
+	/// Share of matches with a home side that ended level.
+	measure 'Home draw rate' = DIVIDE ( CALCULATE ( [Club matches], fact_club_matches[venue] = "Home", fact_club_matches[result] = "Draw" ), [Home matches] )
+		formatString: 0%
+		displayFolder: Home advantage
+		lineageTag: 738fcebd-8398-5a59-bf73-dce15b89e42c
+
+	/// Share of matches the away side won.
+	measure 'Away win rate' = DIVIDE ( CALCULATE ( [Club matches], fact_club_matches[venue] = "Home", fact_club_matches[result] = "Loss" ), [Home matches] )
+		formatString: 0%
+		displayFolder: Home advantage
+		lineageTag: 81b8d2fb-8d2c-5e6b-b346-020b70f622e5
+
+	/// Average goals by the home side.
+	measure 'Home goals per match' = CALCULATE ( [Goals for per match], fact_club_matches[venue] = "Home" )
+		formatString: 0.00
+		displayFolder: Home advantage
+		lineageTag: 6de3b66e-bef9-5a8c-9b19-5ecb8dcbf7e9
+
+	/// Average goals by the away side.
+	measure 'Away goals per match' = CALCULATE ( [Goals against per match], fact_club_matches[venue] = "Home" )
+		formatString: 0.00
+		displayFolder: Home advantage
+		lineageTag: 699981ef-2530-5310-a68b-4d54ff01649e
+
+	/// Two-match knockout ties. With a club filter, ties that club won.
+	measure Ties = COUNTROWS ( fact_ties )
+		formatString: #,0
+		displayFolder: Ties
+		lineageTag: 94687339-33cf-5cc4-83c9-3249aab81c7c
+
+	/// Ties won by the side that was behind after the first match.
+	measure Comebacks = CALCULATE ( [Ties], KEEPFILTERS ( fact_ties[comeback] = TRUE () ) )
+		formatString: #,0
+		displayFolder: Ties
+		lineageTag: 0190d245-bede-5776-9a26-5d64b193f4dc
+
+	/// Ties in which one side led after the first match.
+	measure 'Ties with a leader' = CALCULATE ( [Ties], KEEPFILTERS ( fact_ties[first_match_lead] > 0 ) )
+		formatString: #,0
+		displayFolder: Ties
+		lineageTag: 36bceef9-08f8-5587-8a50-a661b7bb370c
+
+	/// Share of ties with a leader that the side behind went on to win.
+	measure 'Comeback rate' = DIVIDE ( [Comebacks] + 0, [Ties with a leader] )
+		formatString: 0%
+		displayFolder: Ties
+		lineageTag: 162554d6-0919-55f3-8a0b-4c3a4ca82c4d
+
+	/// Share of ties won by the side at home in the second match.
+	measure 'Second match home rate' = DIVIDE ( CALCULATE ( [Ties], KEEPFILTERS ( fact_ties[second_leg_home_won] = TRUE () ) ), [Ties] )
+		formatString: 0%
+		displayFolder: Ties
+		lineageTag: d9242299-adff-5480-963e-64a70ae5e746
+
+	/// Share of 20,000 simulated tournaments in which a club reaches one round. Use one round at a time.
+	measure Chance = SUM ( fact_forecast[chance] )
+		displayFolder: Forecast
+		lineageTag: 6c5f6029-3815-5d56-9ef0-3bfd7182ea23
+
+		formatStringDefinition =
+				VAR v = SELECTEDMEASURE ()
+				RETURN IF ( v > 0 && v < 0.01, """<1%""", IF ( v < 1 && v >= 0.995, """>99%""", "0%" ) )
+
+	/// Share of 20,000 simulated tournaments a club wins.
+	measure 'Chance to win' = CALCULATE ( [Chance], fact_forecast[round] = "Winner" )
+		displayFolder: Forecast
+		lineageTag: 30baf6f1-426e-55a4-bfb6-9f375cf33ab5
+
+		formatStringDefinition =
+				VAR v = SELECTEDMEASURE ()
+				RETURN IF ( v > 0 && v < 0.01, """<1%""", IF ( v < 1 && v >= 0.995, """>99%""", "0%" ) )
+
+	/// Chance for one round. Its hidden total is the chance to win, which only sets the order of the clubs.
+	measure 'Round chance' = IF ( HASONEVALUE ( fact_forecast[round] ), [Chance], [Chance to win] )
+		displayFolder: Forecast
+		lineageTag: 8c969187-eed1-505f-a1aa-1080198839c3
+
+		formatStringDefinition =
+				VAR v = SELECTEDMEASURE ()
+				RETURN IF ( v > 0 && v < 0.01, """<1%""", IF ( v < 1 && v >= 0.995, """>99%""", "0%" ) )
+
+	/// Strength rating of one club in this season's tournament.
+	measure Rating = SELECTEDVALUE ( forecast_clubs[rating] )
+		formatString: 0
+		displayFolder: Forecast
+		lineageTag: a5ab2ce3-9cf5-5d29-b98c-d79bb718a7db
+
+	/// Place by chance to win among the clubs shown.
+	measure 'Forecast rank' = IF ( ISBLANK ( [Chance to win] ), 999, RANKX ( ALLSELECTED ( dim_club ), [Chance to win], , DESC ) )
+		formatString: #,0
+		displayFolder: Forecast
+		lineageTag: 1a4f9d55-e2b0-58b7-b0a8-c21f6b486294
+
+	/// How far a model's chances were from what happened. Lower is better.
+	measure 'Log loss' = SUM ( model_scores[log_loss] )
+		formatString: 0.000
+		displayFolder: Accuracy
+		lineageTag: 6883eea3-4e89-5c2b-9e83-dcb8351f1adf
+
+	/// Chance an earlier forecast gave to the club that went on to win.
+	measure 'Champion chance' = CALCULATE ( SUM ( past_forecasts[chance_to_win] ), KEEPFILTERS ( past_forecasts[won] = TRUE () ) )
+		displayFolder: Accuracy
+		lineageTag: c7cbb34b-62ae-562a-be7e-9a089e4646a0
+
+		formatStringDefinition =
+				VAR v = SELECTEDMEASURE ()
+				RETURN IF ( v > 0 && v < 0.01, """<1%""", IF ( v < 1 && v >= 0.995, """>99%""", "0%" ) )
+
+	/// Highest chance in an earlier forecast.
+	measure 'Favourite chance' = MAX ( past_forecasts[chance_to_win] )
+		displayFolder: Accuracy
+		lineageTag: 8c67618d-9cfa-5522-b656-337e54423d6e
+
+		formatStringDefinition =
+				VAR v = SELECTEDMEASURE ()
+				RETURN IF ( v > 0 && v < 0.01, """<1%""", IF ( v < 1 && v >= 0.995, """>99%""", "0%" ) )
+
+	/// Club with the highest chance in an earlier forecast.
+	measure Favourite = CONCATENATEX ( TOPN ( 1, past_forecasts, past_forecasts[chance_to_win], DESC ), past_forecasts[club], ", " )
+		displayFolder: Accuracy
+		lineageTag: 1b78e363-1253-5d29-b038-a86848330fd5
+
+	/// Ties for which the model gave a chance beforehand.
+	measure 'Ties with a forecast' = CALCULATE ( [Ties], KEEPFILTERS ( NOT ISBLANK ( fact_ties[chance_before] ) ) )
+		formatString: #,0
+		displayFolder: Accuracy
+		lineageTag: a565886d-9aa9-58be-b29b-858b765fe80b
+
+	/// Ties won by the side the model leaned towards.
+	measure 'Ties called right' = CALCULATE ( [Ties], KEEPFILTERS ( fact_ties[chance_before] > 0.5 ) )
+		formatString: #,0
+		displayFolder: Accuracy
+		lineageTag: bcf3e2fc-dcac-56a0-945a-2bc5b161bb11
+
+	/// Share of ties won by the side the model leaned towards.
+	measure 'Called right rate' = DIVIDE ( [Ties called right], [Ties with a forecast] )
+		formatString: 0%
+		displayFolder: Accuracy
+		lineageTag: 2ab9f031-1e2a-5eb9-a475-37c171ca78e5
+
+	/// One sentence under the Clubs title.
+	measure 'Clubs story' =
+			VAR n = COUNTROWS ( FILTER ( ALL ( dim_club ), dim_club[titles] > 0 ) )
+			RETURN "The " & SUMX ( ALL ( dim_club ), dim_club[titles] ) & " titles since 2011-12 went to " & n & " clubs."
+		displayFolder: Titles
+		lineageTag: 8efc8a61-0756-5aee-a665-5276b1af7470
+
+	/// How many ties had a leader.
+	measure 'Comebacks text' = "In " & [Ties with a leader] & " ties that had a leader"
+		displayFolder: Titles
+		lineageTag: 9fb2628b-5479-50d3-a4f9-c562fa83d7cf
+
+	/// One sentence under the Accuracy title.
+	measure 'Accuracy story' =
+			VAR f = CALCULATE ( SUM ( model_scores[right] ), model_scores[model] = "Full ratings" )
+			VAR s = CALCULATE ( SUM ( model_scores[right] ), model_scores[model] = "Same chances for every match" )
+			RETURN "The full model named the right result in " & FORMAT ( f, "0%" ) & " of matches. Giving every match the same chances got " & FORMAT ( s, "0%" ) & "."
+		displayFolder: Titles
+		lineageTag: 747bd53a-4f3a-5c31-8e3d-71945e096723
+
+	/// How many ties went the way the model leaned.
+	measure 'Called right text' = [Ties called right] & " of " & [Ties with a forecast] & " ties went its way. By how sure it was, with ties in brackets"
+		displayFolder: Titles
+		lineageTag: 94919794-9b3f-572a-920e-4552935ba165
+
+	/// Club page title that follows the chosen club.
+	measure 'Club title' = SELECTEDVALUE ( dim_club[club], "Right-click a club and choose Drill through" )
+		displayFolder: Titles
+		lineageTag: 7c05505e-4212-5913-a7dd-81150015e2e1
+
+	/// Country and seasons for the chosen club.
+	measure 'Club story' =
+			VAR n = CALCULATE ( DISTINCTCOUNT ( fact_club_matches[season_id] ) )
+			RETURN IF ( HASONEVALUE ( dim_club[club] ), SELECTEDVALUE ( dim_club[country] ) & ". Played in " & n & " of the " & COUNTROWS ( ALL ( dim_season ) ) & " seasons since 2011-12." )
+		displayFolder: Titles
+		lineageTag: 01938eb4-3654-5f62-a0d2-98fa10a002dc
+
+	/// Says when the forecast was made, or that the club is not in it.
+	measure 'Club forecast text' = IF ( SELECTEDVALUE ( dim_club[this_season] ), "Share of 20,000 simulated tournaments. Made on 30 December 2026", "This season is 2026-27" )
+		displayFolder: Titles
+		lineageTag: cd248ea1-06cf-5c99-87d0-6d48d51da069
+
+	/// Message for clubs that are not in this season's tournament.
+	measure 'Not in season text' = IF ( SELECTEDVALUE ( dim_club[this_season] ), "", "Not in this season's tournament" )
+		displayFolder: Titles
+		lineageTag: 9a560db9-cf25-5a9d-a79f-1cdbf73a45b8
+
+	/// Club name for the hover card.
+	measure 'Tip name' = SELECTEDVALUE ( dim_club[club] )
+		displayFolder: Titles
+		lineageTag: 81442137-e591-57d5-8f1e-d78701bea696
+
+	/// Country for the hover card.
+	measure 'Tip country' = SELECTEDVALUE ( dim_club[country] ) & ", since 2011-12"
+		displayFolder: Titles
+		lineageTag: 73a8ac65-cef1-5d7d-8559-60df16d238e5
+
+	/// All matches since 2011-12, for the hover card.
+	measure 'Tip matches' = FORMAT ( CALCULATE ( [Club matches], REMOVEFILTERS ( dim_season ), REMOVEFILTERS ( dim_stage ) ), "0" )
+		displayFolder: Titles
+		lineageTag: 166ff4af-e5d4-5d31-ba64-79219e29158b
+
+	/// Win rate since 2011-12, for the hover card.
+	measure 'Tip win rate' = FORMAT ( CALCULATE ( [Win rate shown], REMOVEFILTERS ( dim_season ), REMOVEFILTERS ( dim_stage ) ), "0%" )
+		displayFolder: Titles
+		lineageTag: b4420821-986d-54d9-94ee-304f623268f4
+
+	/// Titles since 2011-12, for the hover card.
+	measure 'Tip titles' = FORMAT ( [Titles], "0" )
+		displayFolder: Titles
+		lineageTag: ae0be137-6699-567f-9d42-711ff2c795dd
+
+	/// Rating for the hover card.
+	measure 'Tip rating' = IF ( ISBLANK ( [Rating] ), "Not in this season", FORMAT ( [Rating], "0" ) )
+		displayFolder: Titles
+		lineageTag: 2fc21762-35fe-56b1-a1f7-616e96edb572
+
+	/// Chance to win for the hover card.
+	measure 'Tip chance' =
+			VAR v = [Chance to win]
+			RETURN IF ( ISBLANK ( v ), "Not in this season", IF ( v > 0 && v < 0.01, "<1%", IF ( v < 1 && v >= 0.995, ">99%", FORMAT ( v, "0%" ) ) ) )
+		displayFolder: Titles
+		lineageTag: b4de2512-89ed-59d6-a756-5e115fb79264
+
+	/// Violet for the highest chance shown, grey-violet for the rest.
+	measure 'Leader colour' = IF ( [Forecast rank] = 1, "#8F7BFF", "#7A739F" )
+		displayFolder: Colours
+		lineageTag: 10a048a9-f476-58f5-a930-25c62804eccc
+
+	/// One violet scale: the stronger the violet, the higher the chance.
+	measure 'Chance colour' =
+			VAR v = [Round chance]
+			RETURN IF ( NOT ISBLANK ( v ), "rgba(143,123,255," & FORMAT ( 0.72 * v, "0.000" ) & ")" )
+		displayFolder: Colours
+		lineageTag: 8f64f4f9-5b07-5bd1-afa9-e716a041ca1e
+
+	/// Violet for the club with the most titles.
+	measure 'Most titles colour' = IF ( [Titles] = MAXX ( ALL ( dim_club ), dim_club[titles] ), "#8F7BFF", "#7A739F" )
+		displayFolder: Colours
+		lineageTag: 2a9772cb-0e53-58bd-bbe4-10b6e1ead66c
+
+	/// Violet for clubs with a title since 2011-12.
+	measure 'Title winner colour' = IF ( [Titles] > 0, "#8F7BFF", "#7A739F" )
+		displayFolder: Colours
+		lineageTag: 2eca4603-aa8e-51f4-9c9b-ae6d6b9a04da
+
+	/// Violet for the model used in this report.
+	measure 'Model colour' = IF ( SELECTEDVALUE ( model_scores[model] ) = "Full ratings", "#8F7BFF", "#7A739F" )
+		displayFolder: Colours
+		lineageTag: 1c713c19-fbaa-53a7-8738-37a2a9e14527
+
+	column placeholder
+		dataType: string
+		isHidden
+		lineageTag: 6d14f4e7-3871-557c-9d07-aa51440b972c
+		summarizeBy: none
+		sourceColumn: placeholder
+
+	partition _Measures = m
+		mode: import
+		source = #table(type table [placeholder = text], {})
+

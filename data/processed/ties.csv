@@ -1,0 +1,227 @@
+season,stage,match_date,first_home,second_home,first_total,second_total,matches,winner,extra_time,penalties,first_gap,match_id,p_first,went,p_winner
+2012-13,Round of 16,2013-02-12,Celtic,Juventus,0.0,5.0,2,Juventus,False,False,-3.0,1587,0.17,False,0.83
+2012-13,Round of 16,2013-02-12,Valencia,Paris Saint-Germain,2.0,3.0,2,Paris Saint-Germain,False,False,-1.0,1588,0.676875,False,0.323125
+2012-13,Round of 16,2013-02-13,Real Madrid,Manchester United,3.0,2.0,2,Real Madrid,False,False,0.0,1589,0.5875,True,0.5875
+2012-13,Round of 16,2013-02-13,Shakhtar Donetsk,Borussia Dortmund,2.0,5.0,2,Borussia Dortmund,False,False,0.0,1590,0.0465,False,0.9535
+2012-13,Round of 16,2013-02-19,Arsenal,Bayern Munich,3.0,3.0,2,Bayern Munich,False,False,-2.0,1611,0.194125,False,0.805875
+2012-13,Round of 16,2013-02-19,Porto,Málaga,1.0,2.0,2,Málaga,False,False,1.0,1612,0.144125,False,0.8558749999999999
+2012-13,Round of 16,2013-02-20,AC Milan,Barcelona,2.0,4.0,2,Barcelona,False,False,2.0,1613,0.107125,False,0.892875
+2012-13,Round of 16,2013-02-20,Galatasaray,Schalke 04,4.0,3.0,2,Galatasaray,False,False,0.0,1614,0.142625,True,0.142625
+2012-13,Quarter-finals,2013-04-02,Bayern Munich,Juventus,4.0,0.0,2,Bayern Munich,False,False,2.0,1763,0.775125,True,0.775125
+2012-13,Quarter-finals,2013-04-02,Paris Saint-Germain,Barcelona,3.0,3.0,2,Barcelona,False,False,0.0,1764,0.157375,False,0.842625
+2012-13,Quarter-finals,2013-04-03,Málaga,Borussia Dortmund,2.0,3.0,2,Borussia Dortmund,False,False,0.0,1765,0.275,False,0.725
+2012-13,Quarter-finals,2013-04-03,Real Madrid,Galatasaray,5.0,3.0,2,Real Madrid,False,False,3.0,1766,0.953625,True,0.953625
+2012-13,Semi-finals,2013-04-23,Bayern Munich,Barcelona,7.0,0.0,2,Bayern Munich,False,False,4.0,1859,0.6195,True,0.6195
+2012-13,Semi-finals,2013-04-24,Borussia Dortmund,Real Madrid,4.0,3.0,2,Borussia Dortmund,False,False,3.0,1860,0.491875,True,0.491875
+2012-13,Final,2013-05-25,Borussia Dortmund,Bayern Munich,1.0,2.0,1,Bayern Munich,False,False,-1.0,1982,0.32075,False,0.67925
+2013-14,Round of 16,2014-02-18,Bayer Leverkusen,Paris Saint-Germain,1.0,6.0,2,Paris Saint-Germain,False,False,-4.0,3025,0.579375,False,0.420625
+2013-14,Round of 16,2014-02-18,Manchester City,Barcelona,1.0,4.0,2,Barcelona,False,False,-2.0,3026,0.508375,False,0.491625
+2013-14,Round of 16,2014-02-19,AC Milan,Atlético Madrid,1.0,5.0,2,Atlético Madrid,False,False,-1.0,3027,0.24425,False,0.75575
+2013-14,Round of 16,2014-02-19,Arsenal,Bayern Munich,1.0,3.0,2,Bayern Munich,False,False,-2.0,3028,0.2275,False,0.7725
+2013-14,Round of 16,2014-02-25,Olympiacos,Manchester United,2.0,3.0,2,Manchester United,False,False,2.0,3068,0.15425,False,0.84575
+2013-14,Round of 16,2014-02-25,Zenit,Borussia Dortmund,4.0,5.0,2,Borussia Dortmund,False,False,-2.0,3069,0.07125,False,0.92875
+2013-14,Round of 16,2014-02-26,Galatasaray,Chelsea,1.0,3.0,2,Chelsea,False,False,0.0,3070,0.14575,False,0.85425
+2013-14,Round of 16,2014-02-26,Schalke 04,Real Madrid,2.0,9.0,2,Real Madrid,False,False,-5.0,3071,0.207,False,0.793
+2013-14,Quarter-finals,2014-04-01,Barcelona,Atlético Madrid,1.0,2.0,2,Atlético Madrid,False,False,0.0,3302,0.564125,False,0.435875
+2013-14,Quarter-finals,2014-04-01,Manchester United,Bayern Munich,2.0,4.0,2,Bayern Munich,False,False,0.0,3303,0.193,False,0.8069999999999999
+2013-14,Quarter-finals,2014-04-02,Paris Saint-Germain,Chelsea,3.0,3.0,2,Chelsea,False,False,2.0,3304,0.353375,False,0.646625
+2013-14,Quarter-finals,2014-04-02,Real Madrid,Borussia Dortmund,3.0,2.0,2,Real Madrid,False,False,3.0,3305,0.752375,True,0.752375
+2013-14,Semi-finals,2014-04-22,Atlético Madrid,Chelsea,3.0,1.0,2,Atlético Madrid,False,False,0.0,3428,0.63175,True,0.63175
+2013-14,Semi-finals,2014-04-23,Real Madrid,Bayern Munich,5.0,0.0,2,Real Madrid,False,False,1.0,3429,0.410875,True,0.410875
+2013-14,Final,2014-05-24,Real Madrid,Atlético Madrid,4.0,1.0,1,Real Madrid,True,False,0.0,3573,0.5945,True,0.5945
+2014-15,Round of 16,2015-02-17,Paris Saint-Germain,Chelsea,3.0,3.0,2,Paris Saint-Germain,True,False,0.0,4818,0.3685,True,0.3685
+2014-15,Round of 16,2015-02-17,Shakhtar Donetsk,Bayern Munich,0.0,7.0,2,Bayern Munich,False,False,0.0,4819,0.063375,False,0.936625
+2014-15,Round of 16,2015-02-18,Basel,Porto,1.0,5.0,2,Porto,False,False,0.0,4820,0.429875,False,0.570125
+2014-15,Round of 16,2015-02-18,Schalke 04,Real Madrid,4.0,5.0,2,Real Madrid,False,False,-2.0,4821,0.073625,False,0.926375
+2014-15,Round of 16,2015-02-24,Juventus,Borussia Dortmund,5.0,1.0,2,Juventus,False,False,1.0,4868,0.640375,True,0.640375
+2014-15,Round of 16,2015-02-24,Manchester City,Barcelona,1.0,3.0,2,Barcelona,False,False,-1.0,4869,0.3865,False,0.6134999999999999
+2014-15,Round of 16,2015-02-25,Arsenal,Monaco,3.0,3.0,2,Monaco,False,False,-2.0,4871,0.7075,False,0.2925
+2014-15,Round of 16,2015-02-25,Bayer Leverkusen,Atlético Madrid,1.0,1.0,2,Atlético Madrid,True,True,1.0,4872,0.1335,False,0.8665
+2014-15,Quarter-finals,2015-04-14,Atlético Madrid,Real Madrid,0.0,1.0,2,Real Madrid,False,False,0.0,5185,0.3865,False,0.6134999999999999
+2014-15,Quarter-finals,2015-04-14,Juventus,Monaco,1.0,0.0,2,Juventus,False,False,1.0,5186,0.751125,True,0.751125
+2014-15,Quarter-finals,2015-04-15,Paris Saint-Germain,Barcelona,1.0,5.0,2,Barcelona,False,False,-2.0,5187,0.2525,False,0.7475
+2014-15,Quarter-finals,2015-04-15,Porto,Bayern Munich,4.0,7.0,2,Bayern Munich,False,False,2.0,5188,0.0765,False,0.9235
+2014-15,Semi-finals,2015-05-05,Juventus,Real Madrid,3.0,2.0,2,Juventus,False,False,1.0,5361,0.2995,True,0.2995
+2014-15,Semi-finals,2015-05-06,Barcelona,Bayern Munich,5.0,3.0,2,Barcelona,False,False,3.0,5362,0.613125,True,0.613125
+2014-15,Final,2015-06-06,Juventus,Barcelona,1.0,3.0,1,Barcelona,False,False,-2.0,5524,0.39475,False,0.6052500000000001
+2015-16,Round of 16,2016-02-16,Benfica,Zenit,3.0,1.0,2,Benfica,False,False,1.0,6819,0.439375,True,0.439375
+2015-16,Round of 16,2016-02-16,Paris Saint-Germain,Chelsea,4.0,2.0,2,Paris Saint-Germain,False,False,1.0,6820,0.64925,True,0.64925
+2015-16,Round of 16,2016-02-17,Gent,Wolfsburg,2.0,4.0,2,Wolfsburg,False,False,-1.0,6821,0.2225,False,0.7775
+2015-16,Round of 16,2016-02-17,Roma,Real Madrid,0.0,4.0,2,Real Madrid,False,False,-2.0,6822,0.182,False,0.8180000000000001
+2015-16,Round of 16,2016-02-23,Arsenal,Barcelona,1.0,5.0,2,Barcelona,False,False,-2.0,6862,0.17875,False,0.82125
+2015-16,Round of 16,2016-02-23,Juventus,Bayern Munich,4.0,6.0,2,Bayern Munich,True,False,0.0,6863,0.422125,False,0.577875
+2015-16,Round of 16,2016-02-24,Dynamo Kyiv,Manchester City,1.0,3.0,2,Manchester City,False,False,-2.0,6864,0.125,False,0.875
+2015-16,Round of 16,2016-02-24,PSV Eindhoven,Atlético Madrid,0.0,0.0,2,Atlético Madrid,True,True,0.0,6865,0.07575,False,0.92425
+2015-16,Quarter-finals,2016-04-05,Barcelona,Atlético Madrid,2.0,3.0,2,Atlético Madrid,False,False,1.0,7142,0.73525,False,0.26475000000000004
+2015-16,Quarter-finals,2016-04-05,Bayern Munich,Benfica,3.0,2.0,2,Bayern Munich,False,False,1.0,7143,0.916,True,0.916
+2015-16,Quarter-finals,2016-04-06,Paris Saint-Germain,Manchester City,2.0,3.0,2,Manchester City,False,False,0.0,7144,0.66325,False,0.33675
+2015-16,Quarter-finals,2016-04-06,Wolfsburg,Real Madrid,2.0,3.0,2,Real Madrid,False,False,2.0,7145,0.118125,False,0.881875
+2015-16,Semi-finals,2016-04-26,Manchester City,Real Madrid,0.0,1.0,2,Real Madrid,False,False,0.0,7318,0.269375,False,0.7306250000000001
+2015-16,Semi-finals,2016-04-27,Atlético Madrid,Bayern Munich,2.0,2.0,2,Atlético Madrid,False,False,1.0,7319,0.42875,True,0.42875
+2015-16,Final,2016-05-28,Real Madrid,Atlético Madrid,1.0,1.0,1,Real Madrid,True,True,0.0,7475,0.630125,True,0.630125
+2016-17,Round of 16,2017-02-14,Benfica,Borussia Dortmund,1.0,4.0,2,Borussia Dortmund,False,False,1.0,8705,0.202375,False,0.797625
+2016-17,Round of 16,2017-02-14,Paris Saint-Germain,Barcelona,5.0,6.0,2,Barcelona,False,False,4.0,8706,0.32375,False,0.67625
+2016-17,Round of 16,2017-02-15,Bayern Munich,Arsenal,10.0,2.0,2,Bayern Munich,False,False,4.0,8707,0.69825,True,0.69825
+2016-17,Round of 16,2017-02-15,Real Madrid,Napoli,6.0,2.0,2,Real Madrid,False,False,2.0,8708,0.744125,True,0.744125
+2016-17,Round of 16,2017-02-21,Bayer Leverkusen,Atlético Madrid,2.0,4.0,2,Atlético Madrid,False,False,-2.0,8748,0.2515,False,0.7484999999999999
+2016-17,Round of 16,2017-02-21,Manchester City,Monaco,6.0,6.0,2,Monaco,False,False,2.0,8749,0.548625,False,0.45137499999999997
+2016-17,Round of 16,2017-02-22,Porto,Juventus,0.0,3.0,2,Juventus,False,False,-2.0,8751,0.147875,False,0.852125
+2016-17,Round of 16,2017-02-22,Sevilla,Leicester City,2.0,3.0,2,Leicester City,False,False,1.0,8752,0.689125,False,0.310875
+2016-17,Quarter-finals,2017-04-11,Juventus,Barcelona,3.0,0.0,2,Juventus,False,False,3.0,9089,0.455875,True,0.455875
+2016-17,Quarter-finals,2017-04-12,Atlético Madrid,Leicester City,2.0,1.0,2,Atlético Madrid,False,False,1.0,9090,0.838125,True,0.838125
+2016-17,Quarter-finals,2017-04-12,Bayern Munich,Real Madrid,3.0,6.0,2,Real Madrid,True,False,-1.0,9091,0.458375,False,0.541625
+2016-17,Quarter-finals,2017-04-12,Borussia Dortmund,Monaco,3.0,6.0,2,Monaco,False,False,-1.0,9092,0.528125,False,0.47187500000000004
+2016-17,Semi-finals,2017-05-02,Real Madrid,Atlético Madrid,4.0,2.0,2,Real Madrid,False,False,3.0,9255,0.64125,True,0.64125
+2016-17,Semi-finals,2017-05-03,Monaco,Juventus,1.0,4.0,2,Juventus,False,False,-2.0,9256,0.307875,False,0.692125
+2016-17,Final,2017-06-03,Juventus,Real Madrid,1.0,4.0,1,Real Madrid,False,False,-3.0,9424,0.50475,False,0.49524999999999997
+2017-18,Round of 16,2018-02-13,Basel,Manchester City,2.0,5.0,2,Manchester City,False,False,-4.0,10707,0.090625,False,0.909375
+2017-18,Round of 16,2018-02-13,Juventus,Tottenham,4.0,3.0,2,Juventus,False,False,0.0,10708,0.602125,True,0.602125
+2017-18,Round of 16,2018-02-14,Porto,Liverpool,0.0,5.0,2,Liverpool,False,False,-5.0,10709,0.275125,False,0.7248749999999999
+2017-18,Round of 16,2018-02-14,Real Madrid,Paris Saint-Germain,5.0,2.0,2,Real Madrid,False,False,2.0,10710,0.589125,True,0.589125
+2017-18,Round of 16,2018-02-20,Bayern Munich,Beşiktaş,8.0,1.0,2,Bayern Munich,False,False,5.0,10750,0.921875,True,0.921875
+2017-18,Round of 16,2018-02-20,Chelsea,Barcelona,1.0,4.0,2,Barcelona,False,False,0.0,10751,0.252125,False,0.7478750000000001
+2017-18,Round of 16,2018-02-21,Sevilla,Manchester United,2.0,1.0,2,Sevilla,False,False,0.0,10753,0.304125,True,0.304125
+2017-18,Round of 16,2018-02-21,Shakhtar Donetsk,Roma,2.0,2.0,2,Roma,False,False,1.0,10754,0.20975,False,0.79025
+2017-18,Quarter-finals,2018-04-03,Juventus,Real Madrid,3.0,4.0,2,Real Madrid,False,False,-3.0,11005,0.434,False,0.5660000000000001
+2017-18,Quarter-finals,2018-04-03,Sevilla,Bayern Munich,1.0,2.0,2,Bayern Munich,False,False,-1.0,11006,0.164375,False,0.8356250000000001
+2017-18,Quarter-finals,2018-04-04,Barcelona,Roma,4.0,4.0,2,Roma,False,False,3.0,11010,0.803375,False,0.19662500000000005
+2017-18,Quarter-finals,2018-04-04,Liverpool,Manchester City,5.0,1.0,2,Liverpool,False,False,3.0,11011,0.377375,True,0.377375
+2017-18,Semi-finals,2018-04-24,Liverpool,Roma,7.0,6.0,2,Liverpool,False,False,3.0,11185,0.55375,True,0.55375
+2017-18,Semi-finals,2018-04-25,Bayern Munich,Real Madrid,3.0,4.0,2,Real Madrid,False,False,-1.0,11186,0.475,False,0.525
+2017-18,Final,2018-05-26,Real Madrid,Liverpool,3.0,1.0,1,Real Madrid,False,False,2.0,11375,0.667625,True,0.667625
+2018-19,Round of 16,2019-02-12,Manchester United,Paris Saint-Germain,3.0,3.0,2,Manchester United,False,False,-2.0,13494,0.344125,True,0.344125
+2018-19,Round of 16,2019-02-12,Roma,Porto,3.0,4.0,2,Porto,True,False,1.0,13495,0.560375,False,0.43962500000000004
+2018-19,Round of 16,2019-02-13,Ajax,Real Madrid,5.0,3.0,2,Ajax,False,False,-1.0,13496,0.140625,True,0.140625
+2018-19,Round of 16,2019-02-13,Tottenham,Borussia Dortmund,4.0,0.0,2,Tottenham,False,False,3.0,13497,0.567625,True,0.567625
+2018-19,Round of 16,2019-02-19,Liverpool,Bayern Munich,3.0,1.0,2,Liverpool,False,False,0.0,13580,0.41425,True,0.41425
+2018-19,Round of 16,2019-02-19,Lyon,Barcelona,1.0,5.0,2,Barcelona,False,False,0.0,13581,0.139875,False,0.860125
+2018-19,Round of 16,2019-02-20,Atlético Madrid,Juventus,2.0,3.0,2,Juventus,False,False,2.0,13582,0.36025,False,0.63975
+2018-19,Round of 16,2019-02-20,Schalke 04,Manchester City,2.0,10.0,2,Manchester City,False,False,-1.0,13583,0.158875,False,0.841125
+2018-19,Quarter-finals,2019-04-09,Liverpool,Porto,6.0,1.0,2,Liverpool,False,False,2.0,14161,0.72575,True,0.72575
+2018-19,Quarter-finals,2019-04-09,Tottenham,Manchester City,4.0,4.0,2,Tottenham,False,False,1.0,14162,0.388125,True,0.388125
+2018-19,Quarter-finals,2019-04-10,Ajax,Juventus,3.0,2.0,2,Ajax,False,False,0.0,14164,0.179375,True,0.179375
+2018-19,Quarter-finals,2019-04-10,Manchester United,Barcelona,0.0,4.0,2,Barcelona,False,False,-1.0,14165,0.23725,False,0.76275
+2018-19,Semi-finals,2019-04-30,Tottenham,Ajax,3.0,3.0,2,Tottenham,False,False,-1.0,14429,0.661375,True,0.661375
+2018-19,Semi-finals,2019-05-01,Barcelona,Liverpool,3.0,4.0,2,Liverpool,False,False,3.0,14431,0.641,False,0.359
+2018-19,Final,2019-06-01,Tottenham,Liverpool,0.0,2.0,1,Liverpool,False,False,-2.0,14681,0.377125,False,0.6228750000000001
+2019-20,Round of 16,2020-02-18,Atlético Madrid,Liverpool,4.0,2.0,2,Atlético Madrid,True,False,1.0,16881,0.254375,True,0.254375
+2019-20,Round of 16,2020-02-18,Borussia Dortmund,Paris Saint-Germain,2.0,3.0,2,Paris Saint-Germain,False,False,1.0,16882,0.328875,False,0.671125
+2019-20,Round of 16,2020-02-19,Atalanta,Valencia,8.0,4.0,2,Atalanta,False,False,3.0,16883,0.442875,True,0.442875
+2019-20,Round of 16,2020-02-19,Tottenham,RB Leipzig,0.0,4.0,2,RB Leipzig,False,False,-1.0,16884,0.5405,False,0.4595
+2019-20,Round of 16,2020-02-25,Chelsea,Bayern Munich,1.0,7.0,2,Bayern Munich,False,False,-3.0,16970,0.25175,False,0.7482500000000001
+2019-20,Round of 16,2020-02-25,Napoli,Barcelona,2.0,4.0,2,Barcelona,False,False,0.0,16971,0.220625,False,0.779375
+2019-20,Round of 16,2020-02-26,Lyon,Juventus,2.0,2.0,2,Lyon,False,False,1.0,16973,0.175375,True,0.175375
+2019-20,Round of 16,2020-02-26,Real Madrid,Manchester City,2.0,4.0,2,Manchester City,False,False,-1.0,16974,0.418875,False,0.581125
+2019-20,Quarter-finals,2020-08-12,Atalanta,Paris Saint-Germain,1.0,2.0,1,Paris Saint-Germain,False,False,-1.0,17794,0.39525,False,0.60475
+2019-20,Quarter-finals,2020-08-13,RB Leipzig,Atlético Madrid,2.0,1.0,1,RB Leipzig,False,False,1.0,17798,0.463625,True,0.463625
+2019-20,Quarter-finals,2020-08-14,Barcelona,Bayern Munich,2.0,8.0,1,Bayern Munich,False,False,-6.0,17799,0.467625,False,0.532375
+2019-20,Quarter-finals,2020-08-15,Manchester City,Lyon,1.0,3.0,1,Lyon,False,False,-2.0,17800,0.77175,False,0.22824999999999995
+2019-20,Semi-finals,2020-08-18,RB Leipzig,Paris Saint-Germain,0.0,3.0,1,Paris Saint-Germain,False,False,-3.0,17806,0.41125,False,0.58875
+2019-20,Semi-finals,2020-08-19,Lyon,Bayern Munich,0.0,3.0,1,Bayern Munich,False,False,-3.0,17807,0.2,False,0.8
+2019-20,Final,2020-08-23,Paris Saint-Germain,Bayern Munich,0.0,1.0,1,Bayern Munich,False,False,-1.0,17816,0.392125,False,0.6078749999999999
+2020-21,Round of 16,2021-02-16,Barcelona,Paris Saint-Germain,2.0,5.0,2,Paris Saint-Germain,False,False,-3.0,20075,0.603125,False,0.396875
+2020-21,Round of 16,2021-02-16,RB Leipzig,Liverpool,0.0,4.0,2,Liverpool,False,False,-2.0,20076,0.39325,False,0.60675
+2020-21,Round of 16,2021-02-17,Porto,Juventus,4.0,4.0,2,Porto,True,False,1.0,20078,0.402625,True,0.402625
+2020-21,Round of 16,2021-02-17,Sevilla,Borussia Dortmund,4.0,5.0,2,Borussia Dortmund,False,False,-1.0,20079,0.444125,False,0.555875
+2020-21,Round of 16,2021-02-23,Atlético Madrid,Chelsea,0.0,3.0,2,Chelsea,False,False,-1.0,20194,0.537625,False,0.462375
+2020-21,Round of 16,2021-02-23,Lazio,Bayern Munich,2.0,6.0,2,Bayern Munich,False,False,-3.0,20195,0.144375,False,0.855625
+2020-21,Round of 16,2021-02-24,Atalanta,Real Madrid,1.0,4.0,2,Real Madrid,False,False,-1.0,20197,0.44525,False,0.5547500000000001
+2020-21,Round of 16,2021-02-24,Borussia Mönchengladbach,Manchester City,0.0,4.0,2,Manchester City,False,False,-2.0,20198,0.163375,False,0.836625
+2020-21,Quarter-finals,2021-04-06,Manchester City,Borussia Dortmund,4.0,2.0,2,Manchester City,False,False,1.0,20710,0.799875,True,0.799875
+2020-21,Quarter-finals,2021-04-06,Real Madrid,Liverpool,3.0,1.0,2,Real Madrid,False,False,2.0,20711,0.416875,True,0.416875
+2020-21,Quarter-finals,2021-04-07,Bayern Munich,Paris Saint-Germain,3.0,3.0,2,Paris Saint-Germain,False,False,-1.0,20715,0.738875,False,0.26112500000000005
+2020-21,Quarter-finals,2021-04-07,Porto,Chelsea,1.0,2.0,2,Chelsea,False,False,-2.0,20716,0.498375,False,0.501625
+2020-21,Semi-finals,2021-04-27,Real Madrid,Chelsea,1.0,3.0,2,Chelsea,False,False,0.0,21026,0.564125,False,0.435875
+2020-21,Semi-finals,2021-04-28,Paris Saint-Germain,Manchester City,1.0,4.0,2,Manchester City,False,False,-1.0,21029,0.32325,False,0.67675
+2020-21,Final,2021-05-29,Manchester City,Chelsea,0.0,1.0,1,Chelsea,False,False,-1.0,21412,0.666625,False,0.333375
+2021-22,Round of 16,2022-02-15,Paris Saint-Germain,Real Madrid,2.0,3.0,2,Real Madrid,False,False,1.0,23249,0.4975,False,0.5025
+2021-22,Round of 16,2022-02-15,Sporting CP,Manchester City,0.0,5.0,2,Manchester City,False,False,-5.0,23250,0.1735,False,0.8265
+2021-22,Round of 16,2022-02-16,Inter Milan,Liverpool,1.0,2.0,2,Liverpool,False,False,-2.0,23252,0.25275,False,0.74725
+2021-22,Round of 16,2022-02-16,RB Salzburg,Bayern Munich,2.0,8.0,2,Bayern Munich,False,False,0.0,23253,0.028875,False,0.971125
+2021-22,Round of 16,2022-02-22,Chelsea,Lille,4.0,1.0,2,Chelsea,False,False,2.0,23337,0.782625,True,0.782625
+2021-22,Round of 16,2022-02-22,Villarreal,Juventus,4.0,1.0,2,Villarreal,False,False,0.0,23338,0.383,True,0.383
+2021-22,Round of 16,2022-02-23,Atlético Madrid,Manchester United,2.0,1.0,2,Atlético Madrid,False,False,0.0,23339,0.402625,True,0.402625
+2021-22,Round of 16,2022-02-23,Benfica,Ajax,3.0,2.0,2,Benfica,False,False,0.0,23340,0.25675,True,0.25675
+2021-22,Quarter-finals,2022-04-05,Benfica,Liverpool,4.0,6.0,2,Liverpool,False,False,-2.0,23733,0.19325,False,0.80675
+2021-22,Quarter-finals,2022-04-05,Manchester City,Atlético Madrid,1.0,0.0,2,Manchester City,False,False,1.0,23734,0.72825,True,0.72825
+2021-22,Quarter-finals,2022-04-06,Chelsea,Real Madrid,4.0,5.0,2,Real Madrid,True,False,-2.0,23735,0.4925,False,0.5075000000000001
+2021-22,Quarter-finals,2022-04-06,Villarreal,Bayern Munich,2.0,1.0,2,Villarreal,False,False,1.0,23736,0.173625,True,0.173625
+2021-22,Semi-finals,2022-04-26,Manchester City,Real Madrid,5.0,6.0,2,Real Madrid,True,False,1.0,23967,0.621625,False,0.378375
+2021-22,Semi-finals,2022-04-27,Liverpool,Villarreal,5.0,2.0,2,Liverpool,False,False,2.0,23968,0.79525,True,0.79525
+2021-22,Final,2022-05-28,Liverpool,Real Madrid,0.0,1.0,1,Real Madrid,False,False,-1.0,24254,0.62075,False,0.37925
+2022-23,Round of 16,2023-02-14,AC Milan,Tottenham,1.0,0.0,2,AC Milan,False,False,1.0,25971,0.429875,True,0.429875
+2022-23,Round of 16,2023-02-14,Paris Saint-Germain,Bayern Munich,0.0,3.0,2,Bayern Munich,False,False,-1.0,25972,0.262125,False,0.7378750000000001
+2022-23,Round of 16,2023-02-15,Borussia Dortmund,Chelsea,1.0,2.0,2,Chelsea,False,False,1.0,25973,0.3805,False,0.6194999999999999
+2022-23,Round of 16,2023-02-15,Club Brugge,Benfica,1.0,7.0,2,Benfica,False,False,-2.0,25974,0.153375,False,0.846625
+2022-23,Round of 16,2023-02-21,Eintracht Frankfurt,Napoli,0.0,5.0,2,Napoli,False,False,-2.0,26060,0.29675,False,0.7032499999999999
+2022-23,Round of 16,2023-02-21,Liverpool,Real Madrid,2.0,6.0,2,Real Madrid,False,False,-3.0,26061,0.576875,False,0.423125
+2022-23,Round of 16,2023-02-22,Inter Milan,Porto,1.0,0.0,2,Inter Milan,False,False,1.0,26062,0.5015,True,0.5015
+2022-23,Round of 16,2023-02-22,RB Leipzig,Manchester City,1.0,8.0,2,Manchester City,False,False,0.0,26063,0.230125,False,0.769875
+2022-23,Quarter-finals,2023-04-11,Benfica,Inter Milan,3.0,5.0,2,Inter Milan,False,False,-2.0,26526,0.52225,False,0.47775
+2022-23,Quarter-finals,2023-04-11,Manchester City,Bayern Munich,4.0,1.0,2,Manchester City,False,False,3.0,26527,0.490375,True,0.490375
+2022-23,Quarter-finals,2023-04-12,AC Milan,Napoli,2.0,1.0,2,AC Milan,False,False,1.0,26528,0.308375,True,0.308375
+2022-23,Quarter-finals,2023-04-12,Real Madrid,Chelsea,4.0,0.0,2,Real Madrid,False,False,2.0,26529,0.605375,True,0.605375
+2022-23,Semi-finals,2023-05-09,Real Madrid,Manchester City,1.0,5.0,2,Manchester City,False,False,0.0,26841,0.335625,False,0.6643749999999999
+2022-23,Semi-finals,2023-05-10,AC Milan,Inter Milan,0.0,3.0,2,Inter Milan,False,False,-2.0,26842,0.44825,False,0.55175
+2022-23,Final,2023-06-10,Manchester City,Inter Milan,1.0,0.0,1,Manchester City,False,False,1.0,27099,0.70025,True,0.70025
+2023-24,Round of 16,2024-02-13,Copenhagen,Manchester City,2.0,6.0,2,Manchester City,False,False,-2.0,29405,0.02875,False,0.97125
+2023-24,Round of 16,2024-02-13,RB Leipzig,Real Madrid,1.0,2.0,2,Real Madrid,False,False,-1.0,29406,0.225375,False,0.774625
+2023-24,Round of 16,2024-02-14,Lazio,Bayern Munich,1.0,3.0,2,Bayern Munich,False,False,1.0,29408,0.14,False,0.86
+2023-24,Round of 16,2024-02-14,Paris Saint-Germain,Real Sociedad,4.0,1.0,2,Paris Saint-Germain,False,False,2.0,29409,0.67075,True,0.67075
+2023-24,Round of 16,2024-02-20,Inter Milan,Atlético Madrid,2.0,2.0,2,Atlético Madrid,True,True,1.0,29518,0.685875,False,0.314125
+2023-24,Round of 16,2024-02-20,PSV Eindhoven,Borussia Dortmund,1.0,3.0,2,Borussia Dortmund,False,False,0.0,29519,0.423125,False,0.576875
+2023-24,Round of 16,2024-02-21,Napoli,Barcelona,2.0,4.0,2,Barcelona,False,False,0.0,29521,0.532125,False,0.46787500000000004
+2023-24,Round of 16,2024-02-21,Porto,Arsenal,1.0,1.0,2,Arsenal,True,True,1.0,29522,0.305,False,0.6950000000000001
+2023-24,Quarter-finals,2024-04-09,Arsenal,Bayern Munich,2.0,3.0,2,Bayern Munich,False,False,0.0,30112,0.456,False,0.544
+2023-24,Quarter-finals,2024-04-09,Real Madrid,Manchester City,4.0,4.0,2,Real Madrid,True,True,0.0,30113,0.364,True,0.364
+2023-24,Quarter-finals,2024-04-10,Atlético Madrid,Borussia Dortmund,4.0,5.0,2,Borussia Dortmund,False,False,1.0,30114,0.452,False,0.548
+2023-24,Quarter-finals,2024-04-10,Paris Saint-Germain,Barcelona,6.0,4.0,2,Paris Saint-Germain,False,False,-1.0,30115,0.591875,True,0.591875
+2023-24,Semi-finals,2024-04-30,Bayern Munich,Real Madrid,3.0,4.0,2,Real Madrid,False,False,0.0,30395,0.4615,False,0.5385
+2023-24,Semi-finals,2024-05-01,Borussia Dortmund,Paris Saint-Germain,2.0,0.0,2,Borussia Dortmund,False,False,1.0,30396,0.39225,True,0.39225
+2023-24,Final,2024-06-01,Borussia Dortmund,Real Madrid,0.0,2.0,1,Real Madrid,False,False,-2.0,30716,0.349,False,0.651
+2024-25,Play-offs,2025-02-11,Brest,Paris Saint-Germain,0.0,10.0,2,Paris Saint-Germain,False,False,-3.0,33517,0.14325,False,0.85675
+2024-25,Play-offs,2025-02-11,Juventus,PSV Eindhoven,3.0,4.0,2,PSV Eindhoven,False,False,1.0,33518,0.560125,False,0.439875
+2024-25,Play-offs,2025-02-11,Manchester City,Real Madrid,3.0,6.0,2,Real Madrid,False,False,-1.0,33519,0.46975,False,0.53025
+2024-25,Play-offs,2025-02-11,Sporting CP,Borussia Dortmund,0.0,3.0,2,Borussia Dortmund,False,False,-3.0,33520,0.51725,False,0.48275
+2024-25,Play-offs,2025-02-12,Celtic,Bayern Munich,2.0,3.0,2,Bayern Munich,False,False,-1.0,33521,0.196125,False,0.803875
+2024-25,Play-offs,2025-02-12,Club Brugge,Atalanta,5.0,2.0,2,Club Brugge,False,False,1.0,33522,0.2425,True,0.2425
+2024-25,Play-offs,2025-02-12,Feyenoord,AC Milan,2.0,1.0,2,Feyenoord,False,False,1.0,33523,0.37925,True,0.37925
+2024-25,Play-offs,2025-02-12,Monaco,Benfica,3.0,4.0,2,Benfica,False,False,-1.0,33524,0.407875,False,0.592125
+2024-25,Round of 16,2025-03-04,Borussia Dortmund,Lille,3.0,2.0,2,Borussia Dortmund,False,False,0.0,33830,0.5115,True,0.5115
+2024-25,Round of 16,2025-03-04,Club Brugge,Aston Villa,1.0,6.0,2,Aston Villa,False,False,-2.0,33831,0.498875,False,0.501125
+2024-25,Round of 16,2025-03-04,PSV Eindhoven,Arsenal,3.0,9.0,2,Arsenal,False,False,-6.0,33832,0.2395,False,0.7605
+2024-25,Round of 16,2025-03-04,Real Madrid,Atlético Madrid,2.0,2.0,2,Real Madrid,True,True,1.0,33833,0.676,True,0.676
+2024-25,Round of 16,2025-03-05,Bayern Munich,Bayer Leverkusen,5.0,0.0,2,Bayern Munich,False,False,3.0,33834,0.55225,True,0.55225
+2024-25,Round of 16,2025-03-05,Benfica,Barcelona,1.0,4.0,2,Barcelona,False,False,-1.0,33835,0.316,False,0.6839999999999999
+2024-25,Round of 16,2025-03-05,Feyenoord,Inter Milan,1.0,4.0,2,Inter Milan,False,False,-2.0,33836,0.21475,False,0.78525
+2024-25,Round of 16,2025-03-05,Paris Saint-Germain,Liverpool,1.0,1.0,2,Paris Saint-Germain,True,True,-1.0,33837,0.380375,True,0.380375
+2024-25,Quarter-finals,2025-04-08,Arsenal,Real Madrid,5.0,1.0,2,Arsenal,False,False,3.0,34215,0.4895,True,0.4895
+2024-25,Quarter-finals,2025-04-08,Bayern Munich,Inter Milan,3.0,4.0,2,Inter Milan,False,False,-1.0,34216,0.458125,False,0.541875
+2024-25,Quarter-finals,2025-04-09,Barcelona,Borussia Dortmund,5.0,3.0,2,Barcelona,False,False,4.0,34217,0.6985,True,0.6985
+2024-25,Quarter-finals,2025-04-09,Paris Saint-Germain,Aston Villa,5.0,4.0,2,Paris Saint-Germain,False,False,2.0,34218,0.67775,True,0.67775
+2024-25,Semi-finals,2025-04-29,Arsenal,Paris Saint-Germain,1.0,3.0,2,Paris Saint-Germain,False,False,-1.0,34486,0.636125,False,0.36387499999999995
+2024-25,Semi-finals,2025-04-30,Barcelona,Inter Milan,6.0,7.0,2,Inter Milan,False,False,0.0,34488,0.46125,False,0.5387500000000001
+2024-25,Final,2025-05-31,Paris Saint-Germain,Inter Milan,5.0,0.0,1,Paris Saint-Germain,False,False,5.0,34833,0.479875,True,0.479875
+2025-26,Play-offs,2026-02-17,Benfica,Real Madrid,1.0,3.0,2,Real Madrid,False,False,-1.0,37180,0.347375,False,0.652625
+2025-26,Play-offs,2026-02-17,Borussia Dortmund,Atalanta,3.0,4.0,2,Atalanta,False,False,2.0,37181,0.5425,False,0.4575
+2025-26,Play-offs,2026-02-17,Galatasaray,Juventus,7.0,5.0,2,Galatasaray,True,False,3.0,37182,0.3125,True,0.3125
+2025-26,Play-offs,2026-02-17,Monaco,Paris Saint-Germain,4.0,5.0,2,Paris Saint-Germain,False,False,-1.0,37183,0.135375,False,0.864625
+2025-26,Play-offs,2026-02-18,Bodø/Glimt,Inter Milan,5.0,2.0,2,Bodø/Glimt,False,False,2.0,37185,0.14825,True,0.14825
+2025-26,Play-offs,2026-02-18,Club Brugge,Atlético Madrid,4.0,7.0,2,Atlético Madrid,False,False,0.0,37186,0.41925,False,0.58075
+2025-26,Play-offs,2026-02-18,Olympiacos,Bayer Leverkusen,0.0,2.0,2,Bayer Leverkusen,False,False,-2.0,37187,0.372125,False,0.627875
+2025-26,Play-offs,2026-02-18,Qarabağ,Newcastle United,3.0,9.0,2,Newcastle United,False,False,-5.0,37188,0.090875,False,0.909125
+2025-26,Round of 16,2026-03-10,Atalanta,Bayern Munich,2.0,10.0,2,Bayern Munich,False,False,-5.0,37400,0.1885,False,0.8115
+2025-26,Round of 16,2026-03-10,Atlético Madrid,Tottenham,7.0,5.0,2,Atlético Madrid,False,False,3.0,37401,0.535625,True,0.535625
+2025-26,Round of 16,2026-03-10,Galatasaray,Liverpool,1.0,4.0,2,Liverpool,False,False,1.0,37402,0.134125,False,0.865875
+2025-26,Round of 16,2026-03-10,Newcastle United,Barcelona,3.0,8.0,2,Barcelona,False,False,0.0,37403,0.411125,False,0.588875
+2025-26,Round of 16,2026-03-11,Bayer Leverkusen,Arsenal,1.0,3.0,2,Arsenal,False,False,0.0,37404,0.124125,False,0.875875
+2025-26,Round of 16,2026-03-11,Bodø/Glimt,Sporting CP,3.0,5.0,2,Sporting CP,True,False,3.0,37405,0.3115,False,0.6885
+2025-26,Round of 16,2026-03-11,Paris Saint-Germain,Chelsea,8.0,2.0,2,Paris Saint-Germain,False,False,3.0,37406,0.55275,True,0.55275
+2025-26,Round of 16,2026-03-11,Real Madrid,Manchester City,5.0,1.0,2,Real Madrid,False,False,3.0,37407,0.41125,True,0.41125
+2025-26,Quarter-finals,2026-04-07,Real Madrid,Bayern Munich,4.0,6.0,2,Bayern Munich,False,False,-1.0,37599,0.397,False,0.603
+2025-26,Quarter-finals,2026-04-07,Sporting CP,Arsenal,0.0,1.0,2,Arsenal,False,False,-1.0,37600,0.162375,False,0.8376250000000001
+2025-26,Quarter-finals,2026-04-08,Barcelona,Atlético Madrid,2.0,3.0,2,Atlético Madrid,False,False,-2.0,37601,0.651375,False,0.34862499999999996
+2025-26,Quarter-finals,2026-04-08,Paris Saint-Germain,Liverpool,4.0,0.0,2,Paris Saint-Germain,False,False,2.0,37602,0.5785,True,0.5785
+2025-26,Semi-finals,2026-04-28,Paris Saint-Germain,Bayern Munich,6.0,5.0,2,Paris Saint-Germain,False,False,1.0,37796,0.451875,True,0.451875
+2025-26,Semi-finals,2026-04-29,Atlético Madrid,Arsenal,1.0,2.0,2,Arsenal,False,False,0.0,37797,0.18225,False,0.81775
+2025-26,Final,2026-05-30,Paris Saint-Germain,Arsenal,1.0,1.0,1,Paris Saint-Germain,True,True,0.0,38041,0.4575,True,0.4575

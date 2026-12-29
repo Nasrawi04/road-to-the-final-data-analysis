@@ -1,0 +1,162 @@
+table fact_ties
+	lineageTag: f6599dff-7f00-572d-b0d1-a3fad3f2092e
+
+	column tie_id
+		dataType: int64
+		isHidden
+		isKey
+		formatString: 0
+		lineageTag: c80b567c-b338-5186-8801-05539efd96b9
+		summarizeBy: none
+		sourceColumn: tie_id
+
+	column season_id
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 2ca5e955-d21e-5c60-a659-93d17ae70390
+		summarizeBy: none
+		sourceColumn: season_id
+
+	column stage_id
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: e549d684-47ea-5a86-a1d3-c3d8fe25f48a
+		summarizeBy: none
+		sourceColumn: stage_id
+
+	column winner_id
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 34619999-7771-5077-80b9-bf60075e0373
+		summarizeBy: none
+		sourceColumn: winner_id
+
+	column winner
+		dataType: string
+		lineageTag: cfae3ab1-0406-5ac8-9729-46f2836a2961
+		summarizeBy: none
+		sourceColumn: winner
+
+	column loser
+		dataType: string
+		lineageTag: a26d72e0-b704-5827-af41-19bf026629b3
+		summarizeBy: none
+		sourceColumn: loser
+
+	column first_match_home
+		dataType: string
+		lineageTag: 38e3cdc6-c303-54c2-b3fc-3985c13dcb9b
+		summarizeBy: none
+		sourceColumn: first_match_home
+
+	column first_leg
+		dataType: string
+		lineageTag: 1baf9c18-51b3-56d7-a8aa-e95182a1b033
+		summarizeBy: none
+		sourceColumn: first_leg
+
+	column winner_first_leg_gap
+		dataType: int64
+		formatString: 0
+		lineageTag: 4e88a6fb-0e64-5796-9120-c7a5afec0666
+		summarizeBy: none
+		sourceColumn: winner_first_leg_gap
+
+	column first_match_lead
+		dataType: int64
+		formatString: 0
+		lineageTag: 272fc79e-11b1-54df-a8a4-a9a79ffacb16
+		summarizeBy: none
+		sourceColumn: first_match_lead
+
+	column comeback
+		dataType: boolean
+		lineageTag: b540dc18-80ea-5e63-a247-bce8de3033f2
+		summarizeBy: none
+		sourceColumn: comeback
+
+	column second_leg_home_won
+		dataType: boolean
+		lineageTag: 024b5a96-5a58-56ec-ada7-e4ba32eb47cc
+		summarizeBy: none
+		sourceColumn: second_leg_home_won
+
+	column decided_by
+		dataType: string
+		lineageTag: 2e22c1a9-1548-54af-a0fb-5857cd69646f
+		summarizeBy: none
+		sourceColumn: decided_by
+
+	column total_score
+		dataType: string
+		lineageTag: 72a345b3-b3e3-5ed5-9e8d-d4e2d30ea6cc
+		summarizeBy: none
+		sourceColumn: total_score
+
+	column chance_before
+		dataType: double
+		formatString: 0%
+		lineageTag: 88959ae9-6721-5f3d-a415-dee5e2a5aa80
+		summarizeBy: none
+		sourceColumn: chance_before
+
+	column behind_label =
+			VAR k = fact_ties[first_match_lead]
+			VAR n = COUNTROWS ( FILTER ( ALL ( fact_ties ), fact_ties[first_match_lead] = k ) )
+			RETURN IF ( k = 0, "Level", k & IF ( k = 1, " goal (", " goals (" ) & n & ")" )
+		dataType: string
+		lineageTag: 5880fa1e-ca09-55e2-a2a0-7ea69e6f1aac
+		summarizeBy: none
+		sortByColumn: first_match_lead
+
+	column host_order = SWITCH ( fact_ties[first_leg], "Away side ahead", 1, "Draw", 2, 3 )
+		dataType: int64
+		isHidden
+		lineageTag: 9bb66241-56fb-5e18-8da7-050039f2fc66
+		summarizeBy: none
+
+	column host_position =
+			VAR k = fact_ties[first_leg]
+			VAR n = COUNTROWS ( FILTER ( ALL ( fact_ties ), fact_ties[first_leg] = k ) )
+			RETURN SWITCH ( k, "Away side ahead", "Ahead", "Draw", "Level", "Behind" ) & " (" & n & ")"
+		dataType: string
+		lineageTag: 55282111-aea2-51e5-8593-c9343d04a733
+		summarizeBy: none
+		sortByColumn: host_order
+
+	column surprise_rank = IF ( NOT ISBLANK ( fact_ties[chance_before] ), RANKX ( FILTER ( ALL ( fact_ties ), NOT ISBLANK ( fact_ties[chance_before] ) ), fact_ties[chance_before], , ASC ) )
+		dataType: int64
+		isHidden
+		lineageTag: 043e8fde-8dbf-5d87-ac08-f83215500a71
+		summarizeBy: none
+
+	column lean_order =
+			VAR p = MAX ( fact_ties[chance_before], 1 - fact_ties[chance_before] )
+			RETURN IF ( NOT ISBLANK ( fact_ties[chance_before] ), MIN ( 9, ROUNDDOWN ( ROUND ( p, 4 ) * 10, 0 ) ) )
+		dataType: int64
+		isHidden
+		lineageTag: bef486d5-1627-52e7-9bd0-3dcaeee7ebd4
+		summarizeBy: none
+
+	column lean_band =
+			VAR k = fact_ties[lean_order]
+			VAR n = COUNTROWS ( FILTER ( ALL ( fact_ties ), fact_ties[lean_order] = k ) )
+			RETURN IF ( NOT ISBLANK ( k ), k * 10 & "-" & k * 10 + 10 & "% (" & n & ")" )
+		dataType: string
+		lineageTag: 49b4b5c9-6a26-5f5a-b132-e6b712d5051e
+		summarizeBy: none
+		sortByColumn: lean_order
+
+	partition fact_ties = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\fact_ties.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"tie_id", Int64.Type}, {"season_id", Int64.Type}, {"stage_id", Int64.Type}, {"winner_id", Int64.Type}, {"winner", type text}, {"loser", type text}, {"first_match_home", type text}, {"first_leg", type text}, {"winner_first_leg_gap", Int64.Type}, {"first_match_lead", Int64.Type}, {"comeback", type logical}, {"second_leg_home_won", type logical}, {"decided_by", type text}, {"total_score", type text}, {"chance_before", type number}}, "en-US")
+				in
+				    Typed
+

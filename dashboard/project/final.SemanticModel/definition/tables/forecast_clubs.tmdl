@@ -1,0 +1,42 @@
+table forecast_clubs
+	lineageTag: b2928fba-8452-5a95-9b1a-b5bfcd862660
+
+	column club_id
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 27c0c610-4ef5-53f8-8e5c-a57f492aafe4
+		summarizeBy: none
+		sourceColumn: club_id
+
+	column rating
+		dataType: double
+		formatString: 0.00
+		lineageTag: ebdb116d-b984-5614-9990-1595db2483b6
+		summarizeBy: none
+		sourceColumn: rating
+
+	column expected_points
+		dataType: double
+		formatString: 0.00
+		lineageTag: e5812d54-30ff-5b00-bb77-05be77916629
+		summarizeBy: none
+		sourceColumn: expected_points
+
+	column average_place
+		dataType: double
+		formatString: 0.00
+		lineageTag: 5e9ea503-f800-58d4-9517-29c73d500236
+		summarizeBy: none
+		sourceColumn: average_place
+
+	partition forecast_clubs = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\forecast_clubs.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"club_id", Int64.Type}, {"rating", type number}, {"expected_points", type number}, {"average_place", type number}}, "en-US")
+				in
+				    Typed
+

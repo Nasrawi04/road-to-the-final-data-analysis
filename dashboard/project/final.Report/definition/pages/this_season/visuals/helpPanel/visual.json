@@ -1,0 +1,17 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "helpPanel",
+  "position": {
+    "x": 96,
+    "y": 112,
+    "z": 66000,
+    "height": 560,
+    "width": 480,
+    "tabOrder": 90000
+  },
+  "visualGroup": {
+    "displayName": "How to read this",
+    "groupMode": "ScaleMode"
+  },
+  "isHidden": true
+}

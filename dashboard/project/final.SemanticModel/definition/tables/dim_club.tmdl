@@ -1,0 +1,53 @@
+table dim_club
+	lineageTag: 18a8a077-d756-5d58-a3b5-6f5760e67a85
+
+	column club_id
+		dataType: int64
+		isHidden
+		isKey
+		formatString: 0
+		lineageTag: 8458ce56-e400-57fe-aa1c-390fea489487
+		summarizeBy: none
+		sourceColumn: club_id
+
+	column club
+		dataType: string
+		lineageTag: a3314970-e23b-5aa3-b4c4-459698994636
+		summarizeBy: none
+		sourceColumn: club
+
+	column country
+		dataType: string
+		lineageTag: 03c8f4ac-e042-5f39-8b56-d363ae6364ff
+		summarizeBy: none
+		sourceColumn: country
+
+	column this_season
+		dataType: boolean
+		lineageTag: dd5644d1-9b60-5639-8016-18080b88eadf
+		summarizeBy: none
+		sourceColumn: this_season
+
+	column titles
+		dataType: int64
+		formatString: 0
+		lineageTag: 41976c19-5638-5aec-8927-993702443c97
+		summarizeBy: none
+		sourceColumn: titles
+
+	column dot_label = SWITCH ( dim_club[club], "Real Madrid", "Real Madrid", "Liverpool", "Liverpool", "Juventus", "Juventus", "Benfica", "Benfica", "Shakhtar Donetsk", "Shakhtar Donetsk", "Celtic", "Celtic", REPT ( UNICHAR ( 8203 ), dim_club[club_id] ) )
+		dataType: string
+		isHidden
+		lineageTag: 5ea8c228-d327-5436-94b8-c6ec3ab32888
+		summarizeBy: none
+
+	partition dim_club = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\dim_club.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"club_id", Int64.Type}, {"club", type text}, {"country", type text}, {"this_season", type logical}, {"titles", Int64.Type}}, "en-US")
+				in
+				    Typed
+

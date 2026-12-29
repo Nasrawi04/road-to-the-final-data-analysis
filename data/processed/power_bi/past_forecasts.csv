@@ -1,0 +1,145 @@
+season,forecast_made,club,chance_to_win,won
+2024-25,Before the first match,Manchester City,0.2905,False
+2024-25,Before the first match,Real Madrid,0.2069,False
+2024-25,Before the first match,Bayern Munich,0.0928,False
+2024-25,Before the first match,Inter Milan,0.0771,False
+2024-25,Before the first match,Arsenal,0.0518,False
+2024-25,Before the first match,Liverpool,0.0361,False
+2024-25,Before the first match,Barcelona,0.0341,False
+2024-25,Before the first match,Borussia Dortmund,0.0335,False
+2024-25,Before the first match,Paris Saint-Germain,0.031,True
+2024-25,Before the first match,Atalanta,0.0249,False
+2024-25,Before the first match,Bayer Leverkusen,0.0239,False
+2024-25,Before the first match,RB Leipzig,0.0185,False
+2024-25,Before the first match,Atlético Madrid,0.0179,False
+2024-25,Before the first match,Juventus,0.0138,False
+2024-25,Before the first match,Sporting CP,0.0118,False
+2024-25,Before the first match,AC Milan,0.0085,False
+2024-25,Before the first match,PSV Eindhoven,0.0076,False
+2024-25,Before the first match,Benfica,0.0066,False
+2024-25,Before the first match,Monaco,0.0028,False
+2024-25,Before the first match,Aston Villa,0.002,False
+2024-25,Before the first match,VfB Stuttgart,0.0016,False
+2024-25,Before the first match,Girona,0.0015,False
+2024-25,Before the first match,Lille,0.0014,False
+2024-25,Before the first match,Feyenoord,0.0012,False
+2024-25,Before the first match,Bologna,0.0009,False
+2024-25,Before the first match,Club Brugge,0.0006,False
+2024-25,Before the first match,Sparta Prague,0.0005,False
+2024-25,Before the first match,Dinamo Zagreb,0.0001,False
+2024-25,Before the first match,Celtic,0.0001,False
+2024-25,Before the first match,Brest,0.0001,False
+2024-25,Before the first match,Sturm Graz,0.0,False
+2024-25,Before the first match,RB Salzburg,0.0,False
+2024-25,Before the first match,Slovan Bratislava,0.0,False
+2024-25,Before the first match,Shakhtar Donetsk,0.0,False
+2024-25,Before the first match,Red Star Belgrade,0.0,False
+2024-25,Before the first match,Young Boys,0.0,False
+2024-25,After the league phase,Liverpool,0.2023,False
+2024-25,After the league phase,Inter Milan,0.148,False
+2024-25,After the league phase,Arsenal,0.1465,False
+2024-25,After the league phase,Real Madrid,0.1039,False
+2024-25,After the league phase,Barcelona,0.0778,False
+2024-25,After the league phase,Manchester City,0.0704,False
+2024-25,After the league phase,Atalanta,0.0442,False
+2024-25,After the league phase,Paris Saint-Germain,0.0438,True
+2024-25,After the league phase,Bayern Munich,0.0295,False
+2024-25,After the league phase,Atlético Madrid,0.0286,False
+2024-25,After the league phase,Bayer Leverkusen,0.0259,False
+2024-25,After the league phase,Juventus,0.0115,False
+2024-25,After the league phase,Aston Villa,0.0114,False
+2024-25,After the league phase,Lille,0.0107,False
+2024-25,After the league phase,Borussia Dortmund,0.0085,False
+2024-25,After the league phase,Benfica,0.0084,False
+2024-25,After the league phase,Sporting CP,0.0075,False
+2024-25,After the league phase,PSV Eindhoven,0.0072,False
+2024-25,After the league phase,AC Milan,0.0065,False
+2024-25,After the league phase,Monaco,0.0025,False
+2024-25,After the league phase,Club Brugge,0.0021,False
+2024-25,After the league phase,Feyenoord,0.0016,False
+2024-25,After the league phase,Celtic,0.0008,False
+2024-25,After the league phase,Brest,0.0005,False
+2024-25,After the league phase,Slovan Bratislava,0.0,False
+2024-25,After the league phase,VfB Stuttgart,0.0,False
+2024-25,After the league phase,Sturm Graz,0.0,False
+2024-25,After the league phase,Bologna,0.0,False
+2024-25,After the league phase,Sparta Prague,0.0,False
+2024-25,After the league phase,Girona,0.0,False
+2024-25,After the league phase,Shakhtar Donetsk,0.0,False
+2024-25,After the league phase,Red Star Belgrade,0.0,False
+2024-25,After the league phase,RB Salzburg,0.0,False
+2024-25,After the league phase,RB Leipzig,0.0,False
+2024-25,After the league phase,Dinamo Zagreb,0.0,False
+2024-25,After the league phase,Young Boys,0.0,False
+2025-26,Before the first match,Liverpool,0.1709,False
+2025-26,Before the first match,Arsenal,0.1455,False
+2025-26,Before the first match,Paris Saint-Germain,0.1284,True
+2025-26,Before the first match,Real Madrid,0.087,False
+2025-26,Before the first match,Manchester City,0.0811,False
+2025-26,Before the first match,Bayern Munich,0.0681,False
+2025-26,Before the first match,Inter Milan,0.0669,False
+2025-26,Before the first match,Barcelona,0.0592,False
+2025-26,Before the first match,Chelsea,0.0391,False
+2025-26,Before the first match,Borussia Dortmund,0.0189,False
+2025-26,Before the first match,Napoli,0.017,False
+2025-26,Before the first match,Atlético Madrid,0.0169,False
+2025-26,Before the first match,Benfica,0.0144,False
+2025-26,Before the first match,Newcastle United,0.0134,False
+2025-26,Before the first match,Juventus,0.0116,False
+2025-26,Before the first match,Atalanta,0.0116,False
+2025-26,Before the first match,Bayer Leverkusen,0.0107,False
+2025-26,Before the first match,Tottenham,0.0105,False
+2025-26,Before the first match,PSV Eindhoven,0.0059,False
+2025-26,Before the first match,Sporting CP,0.005,False
+2025-26,Before the first match,Club Brugge,0.0038,False
+2025-26,Before the first match,Athletic Bilbao,0.0032,False
+2025-26,Before the first match,Monaco,0.0028,False
+2025-26,Before the first match,Marseille,0.002,False
+2025-26,Before the first match,Villarreal,0.0019,False
+2025-26,Before the first match,Olympiacos,0.0018,False
+2025-26,Before the first match,Galatasaray,0.0012,False
+2025-26,Before the first match,Eintracht Frankfurt,0.0008,False
+2025-26,Before the first match,Bodø/Glimt,0.0004,False
+2025-26,Before the first match,Ajax,0.0001,False
+2025-26,Before the first match,Qarabağ,0.0,False
+2025-26,Before the first match,Slavia Prague,0.0,False
+2025-26,Before the first match,Pafos,0.0,False
+2025-26,Before the first match,Copenhagen,0.0,False
+2025-26,Before the first match,Union Saint-Gilloise,0.0,False
+2025-26,Before the first match,Kairat,0.0,False
+2025-26,After the league phase,Arsenal,0.3229,False
+2025-26,After the league phase,Bayern Munich,0.1405,False
+2025-26,After the league phase,Liverpool,0.1222,False
+2025-26,After the league phase,Manchester City,0.0851,False
+2025-26,After the league phase,Paris Saint-Germain,0.0809,True
+2025-26,After the league phase,Chelsea,0.0478,False
+2025-26,After the league phase,Inter Milan,0.04,False
+2025-26,After the league phase,Barcelona,0.0361,False
+2025-26,After the league phase,Real Madrid,0.0255,False
+2025-26,After the league phase,Tottenham,0.0239,False
+2025-26,After the league phase,Newcastle United,0.0214,False
+2025-26,After the league phase,Sporting CP,0.0148,False
+2025-26,After the league phase,Atlético Madrid,0.0105,False
+2025-26,After the league phase,Borussia Dortmund,0.0072,False
+2025-26,After the league phase,Juventus,0.0065,False
+2025-26,After the league phase,Benfica,0.0044,False
+2025-26,After the league phase,Bayer Leverkusen,0.0042,False
+2025-26,After the league phase,Atalanta,0.0025,False
+2025-26,After the league phase,Club Brugge,0.002,False
+2025-26,After the league phase,Olympiacos,0.0008,False
+2025-26,After the league phase,Monaco,0.0005,False
+2025-26,After the league phase,Galatasaray,0.0002,False
+2025-26,After the league phase,Bodø/Glimt,0.0001,False
+2025-26,After the league phase,Ajax,0.0,False
+2025-26,After the league phase,Slavia Prague,0.0,False
+2025-26,After the league phase,Union Saint-Gilloise,0.0,False
+2025-26,After the league phase,Qarabağ,0.0,False
+2025-26,After the league phase,Kairat,0.0,False
+2025-26,After the league phase,Pafos,0.0,False
+2025-26,After the league phase,PSV Eindhoven,0.0,False
+2025-26,After the league phase,Napoli,0.0,False
+2025-26,After the league phase,Marseille,0.0,False
+2025-26,After the league phase,Eintracht Frankfurt,0.0,False
+2025-26,After the league phase,Copenhagen,0.0,False
+2025-26,After the league phase,Athletic Bilbao,0.0,False
+2025-26,After the league phase,Villarreal,0.0,False

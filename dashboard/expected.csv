@@ -1,0 +1,41 @@
+﻿check,measure,filters,expected
+Matches played,Matches played,none,2105.0
+Goals,Goals,none,6457.0
+Goals per match,Goals per match,none,3.0675
+Goals per match 2025-26,Goals per match,season 2025-26,3.4444
+"Home win rate, all",Home win rate,none,0.4803
+"Home draw rate, all",Home draw rate,none,0.203
+"Away win rate, all",Away win rate,none,0.3167
+Home win rate 2020-21,Home win rate,season 2020-21,0.4113
+Home win rate 2015-16,Home win rate,season 2015-16,0.5403
+Home win rate 2025-26,Home win rate,season 2025-26,0.5
+Home goals per match,Home goals per match,none,1.7366
+Away goals per match,Away goals per match,none,1.3316
+Real Madrid: club matches,Club matches,club Real Madrid,188.0
+Real Madrid: win rate,Win rate,club Real Madrid,0.6543
+Bayern Munich: club matches,Club matches,club Bayern Munich,179.0
+Bayern Munich: win rate,Win rate,club Bayern Munich,0.676
+Chelsea: club matches,Club matches,club Chelsea,106.0
+Chelsea: win rate,Win rate,club Chelsea,0.5283
+Bodø/Glimt: club matches,Club matches,club Bodø/Glimt,18.0
+Bodø/Glimt: win rate,Win rate,club Bodø/Glimt,0.3889
+Spain: win rate,Win rate,country Spain,0.5191
+England: win rate,Win rate,country England,0.5322
+Türkiye: win rate,Win rate,country Türkiye,0.2596
+"Titles, Real Madrid",Titles,club Real Madrid,6.0
+"Titles, Spain",Titles,country Spain,7.0
+"Titles, all",Titles,none,15.0
+Ties,Ties,none,220.0
+Comebacks,Comebacks,none,38.0
+Comeback rate,Comeback rate,none,0.2159
+"Comeback rate, 1 goal(s) behind",Comeback rate,first_match_lead 1,0.2963
+"Comeback rate, 2 goal(s) behind",Comeback rate,first_match_lead 2,0.1923
+"Comeback rate, 3 goal(s) behind",Comeback rate,first_match_lead 3,0.1034
+Second match at home went through,Second match home rate,none,0.6409
+"Second match at home, first drawn",Second match home rate,first_leg Draw,0.7045
+Paris Saint-Germain: chance to win,Chance,"club Paris Saint-Germain, round Winner",0.229
+Real Madrid: chance to win,Chance,"club Real Madrid, round Winner",0.1727
+Arsenal: chance to win,Chance,"club Arsenal, round Winner",0.1686
+Aston Villa: chance of the top 8,Chance,"club Aston Villa, round Top 8",0.3274
+England: chance to win,Chance,"country England, round Winner",0.271
+All clubs: chance to win,Chance,round Winner,0.9999

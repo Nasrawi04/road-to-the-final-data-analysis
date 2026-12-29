@@ -1,0 +1,4 @@
+model,log_loss,right,matches
+Same chances for every match,1.0291037981324282,0.4901277584204414,861
+Ratings from Champions League results only,0.9339436379868583,0.5853658536585366,861
+Full ratings,0.9070356731914914,0.5934959349593496,861

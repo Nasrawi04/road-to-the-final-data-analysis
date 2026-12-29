@@ -1,0 +1,41 @@
+﻿check,expected,power_bi,match
+Matches played,2105.0,2105.0,yes
+Goals,6457.0,6457.0,yes
+Goals per match,3.0675,3.0675,yes
+Goals per match 2025-26,3.4444,3.4444,yes
+"Home win rate, all",0.4803,0.4803,yes
+"Home draw rate, all",0.203,0.203,yes
+"Away win rate, all",0.3167,0.3167,yes
+Home win rate 2020-21,0.4113,0.4113,yes
+Home win rate 2015-16,0.5403,0.5403,yes
+Home win rate 2025-26,0.5,0.5,yes
+Home goals per match,1.7366,1.7366,yes
+Away goals per match,1.3316,1.3316,yes
+Real Madrid: club matches,188.0,188.0,yes
+Real Madrid: win rate,0.6543,0.6543,yes
+Bayern Munich: club matches,179.0,179.0,yes
+Bayern Munich: win rate,0.676,0.676,yes
+Chelsea: club matches,106.0,106.0,yes
+Chelsea: win rate,0.5283,0.5283,yes
+Bodø/Glimt: club matches,18.0,18.0,yes
+Bodø/Glimt: win rate,0.3889,0.3889,yes
+Spain: win rate,0.5191,0.5191,yes
+England: win rate,0.5322,0.5322,yes
+Türkiye: win rate,0.2596,0.2596,yes
+"Titles, Real Madrid",6.0,6.0,yes
+"Titles, Spain",7.0,7.0,yes
+"Titles, all",15.0,15.0,yes
+Ties,220.0,220.0,yes
+Comebacks,38.0,38.0,yes
+Comeback rate,0.2159,0.2159,yes
+"Comeback rate, 1 goal(s) behind",0.2963,0.2963,yes
+"Comeback rate, 2 goal(s) behind",0.1923,0.1923,yes
+"Comeback rate, 3 goal(s) behind",0.1034,0.1034,yes
+Second match at home went through,0.6409,0.6409,yes
+"Second match at home, first drawn",0.7045,0.7045,yes
+Paris Saint-Germain: chance to win,0.229,0.229,yes
+Real Madrid: chance to win,0.1727,0.1727,yes
+Arsenal: chance to win,0.1686,0.1686,yes
+Aston Villa: chance of the top 8,0.3274,0.3274,yes
+England: chance to win,0.271,0.271,yes
+All clubs: chance to win,0.9999,0.9999,yes

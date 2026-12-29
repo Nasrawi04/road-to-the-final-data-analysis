@@ -1,0 +1,29 @@
+table dim_stage
+	lineageTag: ed2c5178-f397-5155-a689-fb5f0cc0522f
+
+	column stage_id
+		dataType: int64
+		isHidden
+		isKey
+		formatString: 0
+		lineageTag: 4c682767-7cd5-50b9-bc4c-3718143541f2
+		summarizeBy: none
+		sourceColumn: stage_id
+
+	column stage
+		dataType: string
+		lineageTag: 5179cd17-d817-5662-8ec3-2c2450c60985
+		summarizeBy: none
+		sourceColumn: stage
+		sortByColumn: stage_id
+
+	partition dim_stage = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\dim_stage.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"stage_id", Int64.Type}, {"stage", type text}}, "en-US")
+				in
+				    Typed
+

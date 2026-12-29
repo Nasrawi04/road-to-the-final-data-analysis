@@ -1,0 +1,102 @@
+table fact_club_matches
+	lineageTag: 1298e2ac-b3dd-5c21-b5aa-6bf041bdb38b
+
+	column row_id
+		dataType: int64
+		isHidden
+		isKey
+		formatString: 0
+		lineageTag: 9d1c0d4a-65ce-53d3-9023-357ab08d68f7
+		summarizeBy: none
+		sourceColumn: row_id
+
+	column match_id
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 2c6ba6e0-b6ba-5646-810d-168cca052c40
+		summarizeBy: none
+		sourceColumn: match_id
+
+	column match_date
+		dataType: dateTime
+		isHidden
+		formatString: yyyy-mm-dd
+		lineageTag: 8b55c7bb-c1e2-5074-9966-19d869f07dae
+		summarizeBy: none
+		sourceColumn: match_date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column season_id
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 0ce4394a-b699-55f9-9efc-83d4c395006c
+		summarizeBy: none
+		sourceColumn: season_id
+
+	column stage_id
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 97f13d4d-f249-52b8-80ec-ba590cd23581
+		summarizeBy: none
+		sourceColumn: stage_id
+
+	column club_id
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 6e20422f-fc25-5402-a789-02e21eb96898
+		summarizeBy: none
+		sourceColumn: club_id
+
+	column opponent
+		dataType: string
+		lineageTag: 9181f58b-0116-5454-982b-0df39b795926
+		summarizeBy: none
+		sourceColumn: opponent
+
+	column opponent_country
+		dataType: string
+		lineageTag: 324cfa7f-f94c-55b6-bc3f-f85dcf4666a7
+		summarizeBy: none
+		sourceColumn: opponent_country
+
+	column venue
+		dataType: string
+		lineageTag: 72d0ebfb-3178-52cc-a8ce-2a2b58566e31
+		summarizeBy: none
+		sourceColumn: venue
+
+	column gf
+		dataType: int64
+		formatString: 0
+		lineageTag: 5261d0ce-c902-5893-996d-3ea5ae65401d
+		summarizeBy: none
+		sourceColumn: gf
+
+	column ga
+		dataType: int64
+		formatString: 0
+		lineageTag: 25dddbf9-9405-544e-a526-820e08d13715
+		summarizeBy: none
+		sourceColumn: ga
+
+	column result
+		dataType: string
+		lineageTag: 29659094-dfcc-5a0b-8abe-8b2139c50380
+		summarizeBy: none
+		sourceColumn: result
+
+	partition fact_club_matches = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\fact_club_matches.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"row_id", Int64.Type}, {"match_id", Int64.Type}, {"match_date", type date}, {"season_id", Int64.Type}, {"stage_id", Int64.Type}, {"club_id", Int64.Type}, {"opponent", type text}, {"opponent_country", type text}, {"venue", type text}, {"gf", Int64.Type}, {"ga", Int64.Type}, {"result", type text}}, "en-US")
+				in
+				    Typed
+

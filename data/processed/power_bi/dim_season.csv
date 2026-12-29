@@ -1,0 +1,17 @@
+season_id,season,champion,format,finished,fans
+1,2011-12,Chelsea,32 clubs,True,Normal
+2,2012-13,Bayern Munich,32 clubs,True,Normal
+3,2013-14,Real Madrid,32 clubs,True,Normal
+4,2014-15,Barcelona,32 clubs,True,Normal
+5,2015-16,Real Madrid,32 clubs,True,Normal
+6,2016-17,Real Madrid,32 clubs,True,Normal
+7,2017-18,Real Madrid,32 clubs,True,Normal
+8,2018-19,Liverpool,32 clubs,True,Normal
+9,2019-20,Bayern Munich,32 clubs,True,Partly without fans
+10,2020-21,Chelsea,32 clubs,True,Mostly without fans
+11,2021-22,Real Madrid,32 clubs,True,Normal
+12,2022-23,Manchester City,32 clubs,True,Normal
+13,2023-24,Real Madrid,32 clubs,True,Normal
+14,2024-25,Paris Saint-Germain,36 clubs,True,Normal
+15,2025-26,Paris Saint-Germain,36 clubs,True,Normal
+16,2026-27,,36 clubs,False,Normal

@@ -1,0 +1,40 @@
+table model_scores
+	lineageTag: a0270c44-845e-5012-9cca-2157b5e45a9e
+
+	column model
+		dataType: string
+		lineageTag: f47d0f5b-80b5-588e-aec4-cd193df08be8
+		summarizeBy: none
+		sourceColumn: model
+
+	column log_loss
+		dataType: double
+		formatString: 0.000
+		lineageTag: 4b3b1fe3-459e-5f13-b523-09a3efceafb7
+		summarizeBy: none
+		sourceColumn: log_loss
+
+	column right
+		dataType: double
+		formatString: 0%
+		lineageTag: 817000c1-e5f2-5020-baaf-4cd074337998
+		summarizeBy: none
+		sourceColumn: right
+
+	column matches
+		dataType: int64
+		formatString: 0
+		lineageTag: 24c22ded-603d-5c34-8910-35fb30ec250a
+		summarizeBy: none
+		sourceColumn: matches
+
+	partition model_scores = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\model_scores.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"model", type text}, {"log_loss", type number}, {"right", type number}, {"matches", Int64.Type}}, "en-US")
+				in
+				    Typed
+

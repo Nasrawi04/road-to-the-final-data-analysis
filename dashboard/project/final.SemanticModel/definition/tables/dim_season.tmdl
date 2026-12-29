@@ -1,0 +1,61 @@
+table dim_season
+	lineageTag: c099008e-2500-52e3-bea2-6547d5270b10
+
+	column season_id
+		dataType: int64
+		isHidden
+		isKey
+		formatString: 0
+		lineageTag: d3d6c2e1-140e-54a6-a35b-601de50207ab
+		summarizeBy: none
+		sourceColumn: season_id
+
+	column season
+		dataType: string
+		lineageTag: 77701f1c-5a94-54d5-bb66-212ce58687df
+		summarizeBy: none
+		sourceColumn: season
+		sortByColumn: season_id
+
+	column champion
+		dataType: string
+		lineageTag: b20566a8-5d54-5ec2-8f80-9fb629fac55b
+		summarizeBy: none
+		sourceColumn: champion
+
+	column format
+		dataType: string
+		lineageTag: ff1fab86-cc73-590d-a0d3-87c210a0fa69
+		summarizeBy: none
+		sourceColumn: format
+
+	column finished
+		dataType: boolean
+		lineageTag: d5b60368-3733-5863-bbfa-c42f1a681ae4
+		summarizeBy: none
+		sourceColumn: finished
+
+	column fans
+		dataType: string
+		lineageTag: ed72131c-b8cd-5090-9604-e52f4e1d1550
+		summarizeBy: none
+		sourceColumn: fans
+
+	column season_end
+		dataType: int64
+		formatString: 0
+		lineageTag: d722ea06-3442-508c-a8ba-54dc44e67431
+		summarizeBy: none
+		sourceColumn: season_end
+
+	partition dim_season = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\dim_season.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"season_id", Int64.Type}, {"season", type text}, {"champion", type text}, {"format", type text}, {"finished", type logical}, {"fans", type text}}, "en-US"),
+				    Ended = Table.AddColumn(Table.ReplaceValue(Typed, "", null, Replacer.ReplaceValue, {"champion"}), "season_end", each [season_id] + 2011, Int64.Type)
+				in
+				    Ended
+

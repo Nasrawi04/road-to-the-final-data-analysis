@@ -1,0 +1,253 @@
+club_id,round,round_no,chance
+81,Top 8,2,0.9839
+88,Top 8,2,1.0
+7,Top 8,2,0.7797
+15,Top 8,2,0.9956
+18,Top 8,2,0.0858
+68,Top 8,2,0.384
+61,Top 8,2,0.7276
+24,Top 8,2,0.8636
+52,Top 8,2,0.3227
+12,Top 8,2,0.0269
+9,Top 8,2,0.3274
+101,Top 8,2,0.1663
+82,Top 8,2,0.3265
+87,Top 8,2,0.3422
+33,Top 8,2,0.4212
+69,Top 8,2,0.0104
+32,Top 8,2,0.1043
+92,Top 8,2,0.0
+47,Top 8,2,0.0577
+60,Top 8,2,0.0001
+75,Top 8,2,0.0
+111,Top 8,2,0.0458
+44,Top 8,2,0.0279
+79,Top 8,2,0.0
+84,Top 8,2,0.0
+22,Top 8,2,0.0
+108,Top 8,2,0.0
+96,Top 8,2,0.0
+59,Top 8,2,0.0
+55,Top 8,2,0.0
+46,Top 8,2,0.0
+93,Top 8,2,0.0
+97,Top 8,2,0.0
+98,Top 8,2,0.0
+109,Top 8,2,0.0
+2,Top 8,2,0.0
+81,Top 24,1,1.0
+88,Top 24,1,1.0
+7,Top 24,1,1.0
+15,Top 24,1,1.0
+18,Top 24,1,0.9255
+68,Top 24,1,0.9994
+61,Top 24,1,1.0
+24,Top 24,1,1.0
+52,Top 24,1,0.9889
+12,Top 24,1,0.8748
+9,Top 24,1,0.9996
+101,Top 24,1,1.0
+82,Top 24,1,0.9831
+87,Top 24,1,1.0
+33,Top 24,1,1.0
+69,Top 24,1,0.6627
+32,Top 24,1,0.9049
+92,Top 24,1,0.611
+47,Top 24,1,0.9834
+60,Top 24,1,0.8249
+75,Top 24,1,0.8811
+111,Top 24,1,0.7904
+44,Top 24,1,0.7484
+79,Top 24,1,0.3372
+84,Top 24,1,0.6928
+22,Top 24,1,0.3529
+108,Top 24,1,0.5194
+96,Top 24,1,0.3004
+59,Top 24,1,0.0638
+55,Top 24,1,0.176
+46,Top 24,1,0.0064
+93,Top 24,1,0.0001
+97,Top 24,1,0.0189
+98,Top 24,1,0.0
+109,Top 24,1,0.3374
+2,Top 24,1,0.0168
+81,Round of 16,3,0.998
+88,Round of 16,3,1.0
+7,Round of 16,3,0.9702
+15,Round of 16,3,0.9991
+18,Round of 16,3,0.7586
+68,Round of 16,3,0.844
+61,Round of 16,3,0.9096
+24,Round of 16,3,0.9499
+52,Round of 16,3,0.749
+12,Round of 16,3,0.5667
+9,Round of 16,3,0.7312
+101,Round of 16,3,0.6581
+82,Round of 16,3,0.6814
+87,Round of 16,3,0.6778
+33,Round of 16,3,0.7396
+69,Round of 16,3,0.344
+32,Round of 16,3,0.4777
+92,Round of 16,3,0.2869
+47,Round of 16,3,0.4916
+60,Round of 16,3,0.3502
+75,Round of 16,3,0.3875
+111,Round of 16,3,0.3224
+44,Round of 16,3,0.287
+79,Round of 16,3,0.1372
+84,Round of 16,3,0.2363
+22,Round of 16,3,0.1261
+108,Round of 16,3,0.1576
+96,Round of 16,3,0.0622
+59,Round of 16,3,0.0204
+55,Round of 16,3,0.0195
+46,Round of 16,3,0.0017
+93,Round of 16,3,0.0
+97,Round of 16,3,0.003
+98,Round of 16,3,0.0
+109,Round of 16,3,0.053
+2,Round of 16,3,0.0025
+81,Quarter-finals,4,0.8138
+88,Quarter-finals,4,0.7683
+7,Quarter-finals,4,0.7617
+15,Quarter-finals,4,0.7557
+18,Quarter-finals,4,0.4419
+68,Quarter-finals,4,0.5114
+61,Quarter-finals,4,0.5115
+24,Quarter-finals,4,0.508
+52,Quarter-finals,4,0.3531
+12,Quarter-finals,4,0.225
+9,Quarter-finals,4,0.3206
+101,Quarter-finals,4,0.2596
+82,Quarter-finals,4,0.2603
+87,Quarter-finals,4,0.238
+33,Quarter-finals,4,0.2868
+69,Quarter-finals,4,0.1111
+32,Quarter-finals,4,0.139
+92,Quarter-finals,4,0.0863
+47,Quarter-finals,4,0.1369
+60,Quarter-finals,4,0.1031
+75,Quarter-finals,4,0.1005
+111,Quarter-finals,4,0.073
+44,Quarter-finals,4,0.0598
+79,Quarter-finals,4,0.0365
+84,Quarter-finals,4,0.0555
+22,Quarter-finals,4,0.0298
+108,Quarter-finals,4,0.0317
+96,Quarter-finals,4,0.0086
+59,Quarter-finals,4,0.0045
+55,Quarter-finals,4,0.0015
+46,Quarter-finals,4,0.0003
+93,Quarter-finals,4,0.0
+97,Quarter-finals,4,0.0004
+98,Quarter-finals,4,0.0
+109,Quarter-finals,4,0.0054
+2,Quarter-finals,4,0.0003
+81,Semi-finals,5,0.605
+88,Semi-finals,5,0.5407
+7,Semi-finals,5,0.5007
+15,Semi-finals,5,0.5114
+18,Semi-finals,5,0.2628
+68,Semi-finals,5,0.2496
+61,Semi-finals,5,0.2043
+24,Semi-finals,5,0.1902
+52,Semi-finals,5,0.1406
+12,Semi-finals,5,0.094
+9,Semi-finals,5,0.11
+101,Semi-finals,5,0.0933
+82,Semi-finals,5,0.0756
+87,Semi-finals,5,0.0663
+33,Semi-finals,5,0.0734
+69,Semi-finals,5,0.0394
+32,Semi-finals,5,0.0387
+92,Semi-finals,5,0.0296
+47,Semi-finals,5,0.042
+60,Semi-finals,5,0.03
+75,Semi-finals,5,0.0319
+111,Semi-finals,5,0.0166
+44,Semi-finals,5,0.0136
+79,Semi-finals,5,0.0105
+84,Semi-finals,5,0.0127
+22,Semi-finals,5,0.0074
+108,Semi-finals,5,0.0068
+96,Semi-finals,5,0.0012
+59,Semi-finals,5,0.0008
+55,Semi-finals,5,0.0001
+46,Semi-finals,5,0.0001
+93,Semi-finals,5,0.0
+97,Semi-finals,5,0.0001
+98,Semi-finals,5,0.0
+109,Semi-finals,5,0.0008
+2,Semi-finals,5,0.0
+81,Final,6,0.3895
+88,Final,6,0.3234
+7,Final,6,0.3034
+15,Final,6,0.2822
+18,Final,6,0.1459
+68,Final,6,0.118
+61,Final,6,0.0794
+24,Final,6,0.0638
+52,Final,6,0.056
+12,Final,6,0.0353
+9,Final,6,0.0373
+101,Final,6,0.0316
+82,Final,6,0.024
+87,Final,6,0.0176
+33,Final,6,0.0183
+69,Final,6,0.012
+32,Final,6,0.01
+92,Final,6,0.0095
+47,Final,6,0.0111
+60,Final,6,0.008
+75,Final,6,0.0077
+111,Final,6,0.0041
+44,Final,6,0.003
+79,Final,6,0.0026
+84,Final,6,0.0028
+22,Final,6,0.0016
+108,Final,6,0.0014
+96,Final,6,0.0002
+59,Final,6,0.0001
+55,Final,6,0.0
+46,Final,6,0.0
+93,Final,6,0.0
+97,Final,6,0.0
+98,Final,6,0.0
+109,Final,6,0.0
+2,Final,6,0.0
+81,Winner,7,0.229
+88,Winner,7,0.1727
+7,Winner,7,0.1686
+15,Winner,7,0.1464
+18,Winner,7,0.0749
+68,Winner,7,0.0558
+61,Winner,7,0.0299
+24,Winner,7,0.0217
+52,Winner,7,0.021
+12,Winner,7,0.0147
+9,Winner,7,0.0126
+101,Winner,7,0.0112
+82,Winner,7,0.0088
+87,Winner,7,0.0058
+33,Winner,7,0.0048
+69,Winner,7,0.0041
+32,Winner,7,0.0034
+92,Winner,7,0.0032
+47,Winner,7,0.0027
+60,Winner,7,0.0026
+75,Winner,7,0.002
+111,Winner,7,0.001
+44,Winner,7,0.001
+79,Winner,7,0.0008
+84,Winner,7,0.0006
+22,Winner,7,0.0004
+108,Winner,7,0.0002
+96,Winner,7,0.0
+59,Winner,7,0.0
+55,Winner,7,0.0
+46,Winner,7,0.0
+93,Winner,7,0.0
+97,Winner,7,0.0
+98,Winner,7,0.0
+109,Winner,7,0.0
+2,Winner,7,0.0

@@ -1,0 +1,43 @@
+table fact_forecast
+	lineageTag: 44d7751d-3933-53ff-8dce-43a7881b128c
+
+	column club_id
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 4df95200-3a35-55cd-9916-12c441025386
+		summarizeBy: none
+		sourceColumn: club_id
+
+	column round
+		dataType: string
+		lineageTag: 270a8c7d-1f24-59b7-84b7-50af06f27086
+		summarizeBy: none
+		sourceColumn: round
+		sortByColumn: round_no
+
+	column round_no
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: cb293d7c-a410-508b-a3ed-ff90cdb08e8c
+		summarizeBy: none
+		sourceColumn: round_no
+
+	column chance
+		dataType: double
+		formatString: 0%
+		lineageTag: 28504df9-d226-51c2-b570-fde260828c1d
+		summarizeBy: none
+		sourceColumn: chance
+
+	partition fact_forecast = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\fact_forecast.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"club_id", Int64.Type}, {"round", type text}, {"round_no", Int64.Type}, {"chance", type number}}, "en-US")
+				in
+				    Typed
+

@@ -1,0 +1,35 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/bookmarksMetadata/1.0.0/schema.json",
+  "items": [
+    {
+      "name": "help_this_season_open"
+    },
+    {
+      "name": "help_this_season_close"
+    },
+    {
+      "name": "help_clubs_open"
+    },
+    {
+      "name": "help_clubs_close"
+    },
+    {
+      "name": "help_home_advantage_open"
+    },
+    {
+      "name": "help_home_advantage_close"
+    },
+    {
+      "name": "help_comebacks_open"
+    },
+    {
+      "name": "help_comebacks_close"
+    },
+    {
+      "name": "help_accuracy_open"
+    },
+    {
+      "name": "help_accuracy_close"
+    }
+  ]
+}
